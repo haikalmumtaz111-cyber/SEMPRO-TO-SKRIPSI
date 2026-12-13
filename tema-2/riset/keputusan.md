@@ -1,6 +1,19 @@
 # Status Keputusan Penelitian (Tema 2)
 
-Diperbarui: 11 November 2026
+Diperbarui: 14 Desember 2026
+
+## Status Pasca-Seminar (13 sampai 14 Desember 2026)
+
+- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai subbab E di `proposal.md`. Revisi 2 (penjelasan maksud "item-item" agar tidak bias) **ditunda sementara** atas permintaan user.
+- **Penelaah 1 (Bu Putri):** Rekaman lisan (6 menit 46 detik) dan foto coretan naskah (sampul, hal. 7, 8, 9) sudah dibedah lengkap. Dua catatan bernomor pada Gambar 1 halaman 9:
+  - **Catatan ①:** cari penelitian kuantitatif bermetode serupa (`X -> Y1, Y2, Y3`, `KPPM`); jika tidak ketemu, alternatif cadangannya `X1, X2, X3 -> Y` (`Hubungan / KPPM`).
+  - **Catatan ②:** `Respon` pada kotak Y1, Y2, Y3 dicoret dan ditulis `Sikap` (terkait pertanyaan lisan Bu Putri: apakah sikap sama dengan respons, karena naskah mengutip Breckler 1984). Jika tidak diubah jadi Sikap, diminta mencari penelitian yang juga membahas Respons.
+- **Hasil penelusuran (13 Desember 2026):** Lebih dari 150 kandidat OpenAlex dicek dan lebih dari 10 PDF lengkap dibaca. Belum ditemukan satu artikel yang memenuhi keempat syarat sekaligus (1 X saja, Y bernama Respons, 3 Y terpisah, dan KPPM), tetapi ditemukan **5 PDF terverifikasi** yang mencakup pola dan variabel tersebut (tersimpan di `tema-2/riset/revisi-pasca-sempro/pdf-rujukan/`): Ronauli dkk. (2016, UNPAD), Fadhillah (2025, UIN Walisongo), Triaputri & Muljono (2022, IPB), Panosa dkk. (2019, UNPAD), dan Pramudita dkk. (2023, UNDIP).
+- **Keputusan yang masih terbuka (belum dipilih user):**
+  1. **Pilihan 1 (Rekomendasi):** Bawa `tema-2/riset/revisi-pasca-sempro/ringkasan-konsultasi-bu-putri.md` dan 5 PDF rujukan untuk konsultasi ke Bu Putri dulu (minta beliau memilih Opsi A, B, atau C) sebelum membongkar naskah.
+  2. **Pilihan 2:** Langsung ubah nama Y menjadi Sikap (tetap 3 bagian + KPPM) dan sesuaikan kuesioner.
+  3. **Pilihan 3:** Langsung rombak pola menjadi `X1, X2, X3 -> 1 Y` (tetap bernama Respons sebagai 1 skor total).
+- Rincian lengkap progres, ringkasan pemahaman, kalimat siap ucap ke penguji, dan berkas konsultasi ada di folder `tema-2/riset/revisi-pasca-sempro/`.
 
 ## Cara kerja tema 2
 

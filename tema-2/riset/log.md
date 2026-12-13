@@ -459,3 +459,20 @@
 - Lanjutan 24 November 2026: atas permintaan user, BAB III dan BAB IV keenam skripsi diunggah ke Google Drive user, folder "Penelitian Terdahulu Tema 2 (Bab III dan IV)". BAB III Budiarti diunggah dalam versi kecil (`budiarti-bab3-kecil.pdf`, 3,06 MB, hitam putih) karena aslinya 9,9 MB melebihi batas unggah. User sudah membukanya dan menyatakan masih terbaca. PDF tetap tidak disimpan di repo.
 - Lanjutan 24 November 2026: latihan bank soal bagian 5 selesai (5.1 sampai 5.5). Temuan dari latihan: user sempat menukar afektif dan konatif, menyebut Breckler untuk informasi, menyebut Lewis mendukung ketiga respons (Lewis hanya sikap dan niat), dan menyebut Satu Haji "memang nama resminya". Semua sudah diluruskan dan kalimat jawabannya dicatat di bank soal. Keterbatasan orang yang batal mendaftar dicatat di `keputusan.md`.
 - Lanjutan 24 November 2026: latihan bagian 6 sampai soal 6.2. Soal 6.1 lolos (koreksi: "salah satu informasi pertama", bukan "yang pertama kali"). Soal 6.2 lolos dengan catatan: alasan tiga uji hubungan (respons tidak digabung menjadi satu skor) dijelaskan ulang dengan contoh Pak Budi dan Pak Asep, tetapi belum diucapkan user di percobaan terakhir. Berikutnya: soal 6.3.
+
+
+## 13 sampai 14 Desember 2026 (bedah masukan Penelaah 1 Bu Putri dan penelusuran metode serupa)
+
+- **Yang dikerjakan:**
+  - Membedah rekaman Penelaah 1 (Bu Putri, 6 menit 46 detik) dan foto coretan naskah (sampul, hal. 7, 8, 9). Dipastikan bahwa tabel matriks di bawah halaman 9 bersih; coretan ada pada Gambar 1 (Skema alur penelitian) berisi Catatan ① (`Metode serupa X -> Y1, Y2, Y3 KPPM` plus sketsa cadangan `X1, X2, X3 -> Y` `Hubungan / KPPM`) dan Catatan ② (`Respon` pada kotak Y1 sampai Y3 dicoret dan ditulis `Sikap`).
+  - Menjelaskan ulang konsep metodologi yang ditanyakan user (KPPM dan Rank Spearman, skala korelasi `+1`, `0`, `-1`, sebaran normal dengan perumpamaan gunung seimbang, regresi lawan korelasi, keabsahan survei potong lintang sekali waktu, alasan judul "Hubungan" bukan "Pengaruh", serta beda "Respons" dan "Sikap" terkait Breckler 1984) beserta kalimat siap ucap ke penguji.
+  - Menelusuri penelitian kuantitatif serupa (Jalur A) lewat OpenAlex untuk pola `1 X -> banyak Y` dengan korelasi dan variabel **Respons** (kognitif, afektif, konatif). Lebih dari 150 kandidat disaring dan lebih dari 10 PDF lengkap diunduh dan dibaca isinya.
+  - Hasil jujur: belum ada satu artikel yang memenuhi keempat syarat sekaligus (1 X saja, Y bernama Respons, 3 Y terpisah, dan KPPM). Dipilih 5 PDF terverifikasi berkualitas baik dari kampus Indonesia: Ronauli dkk. (2016, Fikom UNPAD, koreksi dari metadata OpenAlex yang keliru menulis Wahyudin 2019), Fadhillah (2025, UIN Walisongo), Triaputri & Muljono (2022, IPB), Panosa dkk. (2019, UNPAD), dan Pramudita dkk. (2023, UNDIP).
+  - Menyusun draf lembar konsultasi 1 halaman (`riset/revisi-pasca-sempro/ringkasan-konsultasi-bu-putri.md`), rekap progres dan keputusan terbuka (`riset/revisi-pasca-sempro/progres-dan-keputusan-terbuka.md`), serta menyalin 5 PDF rujukan asli ke `riset/revisi-pasca-sempro/pdf-rujukan/`.
+  - Naskah `proposal/proposal.md` belum diubah.
+- **Keputusan user:**
+  - Revisi 2 Penelaah 2 (Bu Shilah, soal "item-item") ditunda dulu.
+  - Memilih menelusuri dulu penelitian kuantitatif tentang respons sebelum merombak naskah.
+  - Melihat pratinjau ringkasan konsultasi untuk Bu Putri, lalu meminta seluruh progres dan keputusan terbuka di-push dulu ke repo agar foldernya bisa diunduh.
+  - **Belum diputuskan:** pilihan antara Pilihan 1 (konsultasi ke Bu Putri dengan ringkasan gabungan + 5 PDF), Pilihan 2 (langsung ganti Y menjadi Sikap), atau Pilihan 3 (langsung rombak ke `X1, X2, X3 -> 1 Y`).
+- **Tugas berikutnya:** Menunggu keputusan user atas Pilihan 1, 2, atau 3. Jika memilih Pilihan 1, lengkapi bahan cetak/konsultasi Bu Putri lalu eksekusi revisi sesuai arahan beliau; setelah itu lanjut ke Revisi 2 Bu Shilah dan daftar pengingat pasca-seminar di `riset/keputusan.md`.
