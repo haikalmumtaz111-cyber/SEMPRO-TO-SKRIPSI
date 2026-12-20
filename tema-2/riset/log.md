@@ -476,3 +476,22 @@
   - Melihat pratinjau ringkasan konsultasi untuk Bu Putri, lalu meminta seluruh progres dan keputusan terbuka di-push dulu ke repo agar foldernya bisa diunduh.
   - **Belum diputuskan:** pilihan antara Pilihan 1 (konsultasi ke Bu Putri dengan ringkasan gabungan + 5 PDF), Pilihan 2 (langsung ganti Y menjadi Sikap), atau Pilihan 3 (langsung rombak ke `X1, X2, X3 -> 1 Y`).
 - **Tugas berikutnya:** Menunggu keputusan user atas Pilihan 1, 2, atau 3. Jika memilih Pilihan 1, lengkapi bahan cetak/konsultasi Bu Putri lalu eksekusi revisi sesuai arahan beliau; setelah itu lanjut ke Revisi 2 Bu Shilah dan daftar pengingat pasca-seminar di `riset/keputusan.md`.
+
+
+## 15 sampai 16 Desember 2026 (pemilihan Rancangan 1 dan pembuatan lembar usulan 1 halaman untuk Bu Putri)
+
+- **Yang dikerjakan:**
+  - Membahas perbandingan pola `1 X -> 1 Y`, `X1, X2, X3 -> 1 Y`, dan `1 X -> 3 Y`, serta membandingkan secara rinci **Rancangan 1 (`X1, X2 -> 1 Y Sikap`)** dengan **Rancangan 3 (`1 X -> 3 Y Sikap`)** dari sisi cara olah skor, pengujian SPSS, kemudahan, dan risiko sidang.
+  - Meluruskan kembali perbedaan **respons spontan** (seperti terkejut) dan **sikap** (penilaian menerima atau keberatan serta kesiapan), termasuk koreksi atas selip kata "terkejut" yang sempat masuk contoh sikap dan berhasil ditangkap sendiri oleh user.
+  - Menjelaskan ulang secara ringkas 5 istilah metodologi atas permintaan user: uji normalitas (perumpamaan gunung seimbang), uji reliabilitas (3 termometer), korelasi dan KPPM, korelasi ganda, serta regresi linear.
+  - Menyusun **lembar usulan rancangan revisi 1 halaman** (A4 siap cetak dan siap kirim) untuk dimintakan persetujuan awal ke Penelaah 1 (Bu Putri) sebelum merombak seluruh isi `proposal/proposal.md`:
+    - `riset/revisi-pasca-sempro/skema-rancangan-1.png` (bagan baru `X1`, `X2` menuju `Y` tanpa mata panah sebab akibat)
+    - `riset/revisi-pasca-sempro/rancangan-revisi-bu-putri.pdf` (tepat 1 halaman A4 siap cetak/kirim WA, sudah dicek tampilan visualnya)
+    - `riset/revisi-pasca-sempro/rancangan-revisi-bu-putri.docx` (versi Word dapat disunting)
+    - `riset/revisi-pasca-sempro/rancangan-revisi-bu-putri.md` (versi Markdown)
+    - `riset/revisi-pasca-sempro/latihan-tanya-jawab-bu-putri.md` (6 ronde tanya jawab berlapis untuk persiapan konsultasi Bu Putri)
+  - Naskah `proposal/proposal.md` sengaja belum diubah sebelum ada ACC awal dari Bu Putri.
+- **Keputusan user:**
+  - Memilih membuat lembar rancangan 1 halaman terlebih dahulu untuk meminta ACC awal Bu Putri sebelum merombak penuh naskah proposal.
+  - Memilih **Rancangan 1 (`X1, X2 -> 1 Y Sikap`)** sebagai rancangan yang diajukan ke Bu Putri.
+- **Tugas berikutnya:** User memeriksa isi lembar rancangan 1 halaman (dan memberi tahu jika ingin di-push ke GitHub atau ada kata yang mau diubah), lalu menyerahkannya ke Bu Putri beserta PDF Ronauli dkk. (2016). Setelah Bu Putri memberi ACC awal (termasuk pilihan versi judul dan cakupan uji KPPM), baru merombak penuh `proposal/proposal.md` dan kuesioner Y.
