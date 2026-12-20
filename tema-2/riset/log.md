@@ -495,3 +495,15 @@
   - Memilih membuat lembar rancangan 1 halaman terlebih dahulu untuk meminta ACC awal Bu Putri sebelum merombak penuh naskah proposal.
   - Memilih **Rancangan 1 (`X1, X2 -> 1 Y Sikap`)** sebagai rancangan yang diajukan ke Bu Putri.
 - **Tugas berikutnya:** User memeriksa isi lembar rancangan 1 halaman (dan memberi tahu jika ingin di-push ke GitHub atau ada kata yang mau diubah), lalu menyerahkannya ke Bu Putri beserta PDF Ronauli dkk. (2016). Setelah Bu Putri memberi ACC awal (termasuk pilihan versi judul dan cakupan uji KPPM), baru merombak penuh `proposal/proposal.md` dan kuesioner Y.
+
+
+## 20 Desember 2026 (klarifikasi kata "khawatir" dan panduan jawaban 21 pertanyaan user)
+
+- **Yang dikerjakan:**
+  - Memastikan bahwa kata "khawatir" tidak dipakai di lembar 1 halaman Rancangan 1 (`rancangan-revisi-bu-putri.pdf`), dan menyepakati untuk tidak memakai kata "terkejut" maupun "khawatir" pada kuesioner Sikap agar tidak tercampur dengan draf Respons yang lama.
+  - Menyusun jawaban lengkap atas seluruh 21 pertanyaan unik yang dicatat user dari pembacaan ulang riwayat sesi (mencakup fenomena PPM lawan sikap, alasan penggabungan skor, teori inti Rancangan 1, Lewis dkk. 2024, McGuire 1989 dan Hornik dkk. 2013, Ronauli dkk. 2016, arti huruf `r`, sampel 75, hasil tidak signifikan, uji normalitas dan gunung seimbang, KPPM lawan Rank Spearman, Hubungan lawan Pengaruh, korelasi lawan regresi, dan alasan potong lintang) ke dalam berkas:
+    - `riset/revisi-pasca-sempro/jawaban-21-pertanyaan-user.md`
+    - `riset/revisi-pasca-sempro/jawaban-21-pertanyaan-user.pdf`
+- **Keputusan user:**
+  - Meminta seluruh jawaban ditaruh ke file Markdown dan PDF (tidak panjang di chat) supaya nyaman dibaca.
+- **Tugas berikutnya:** User membaca panduan 21 pertanyaan tersebut, lalu menyerahkan lembar 1 halaman (`rancangan-revisi-bu-putri.pdf`) ke Bu Putri untuk persetujuan awal.
