@@ -514,6 +514,7 @@
 - **Yang dikerjakan:**
   - Menyederhanakan `riset/revisi-pasca-sempro/rancangan-revisi-bu-putri.pdf`, `.docx`, dan `.md` sesuai arahan user: menghapus baris Nama/NIM/Prodi, menghapus judul alternatif di kotak judul, menghapus keterangan Gambar 1, meringkas bagian 5 menjadi **5. PERMOHONAN ARAHAN** (2 poin tanpa kotak centang dan tanpa kolom tanda tangan), serta menambahkan keterangan *"diukur setelah menerima penjelasan petugas saat pendaftaran"* pada definisi Variabel Terikat (`Y`).
   - Memverifikasi visual hasil PDF tetap tepat 1 halaman A4 yang rapi dan lega dibaca.
+  - Menyederhanakan pilihan kata agar lebih membumi dan bebas istilah tinggi (`asosiasi` -> `hubungan`, `selaras` -> `cocok`, `lazim` -> `umum dipakai`, `murni` -> `benar-benar`, `cakupan uji` -> `uji analisis`, `kewajaran` -> `wajar tidaknya`).
 - **Keputusan user:**
   - Tetap memakai nama variabel terikat **Sikap terhadap Masa Tunggu Keberangkatan** (diukur setelah penjelasan petugas saat pendaftaran) dan menyimpan opsi judul alternatif untuk disampaikan lisan bila diperlukan.
 - **Tugas berikutnya:** User menyerahkan `rancangan-revisi-bu-putri.pdf` (beserta lampiran PDF Ronauli dkk., 2016) kepada Bu Putri untuk persetujuan awal sebelum merombak naskah lengkap `proposal/proposal.md`.
