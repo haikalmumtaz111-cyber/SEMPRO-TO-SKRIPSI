@@ -518,3 +518,17 @@
 - **Keputusan user:**
   - Tetap memakai nama variabel terikat **Sikap terhadap Masa Tunggu Keberangkatan** (diukur setelah penjelasan petugas saat pendaftaran) dan menyimpan opsi judul alternatif untuk disampaikan lisan bila diperlukan.
 - **Tugas berikutnya:** User menyerahkan `rancangan-revisi-bu-putri.pdf` (beserta lampiran PDF Ronauli dkk., 2016) kepada Bu Putri untuk persetujuan awal sebelum merombak naskah lengkap `proposal/proposal.md`.
+
+
+## 21 Desember 2026 (lembar 1 halaman daftar penelusuran penelitian bermetode serupa)
+
+- **Yang dikerjakan:**
+  - Membuat lembar pendamping 1 halaman A4 siap cetak untuk mendampingi `rancangan-revisi-bu-putri.pdf` berisi ringkasan 4 syarat awal yang dicari, tabel 5 penelitian terdekat (PDF lengkap tersimpan dan diverifikasi: Ronauli dkk. 2016, Fadhillah 2025, Triaputri & Muljono 2022, Panosa dkk. 2019, Pramudita dkk. 2023), tabel 8 penelitian lain yang turut diperiksa, dan kesimpulan penelusuran.
+  - Berkas disimpan dalam tiga format seragam dengan tampilan lembar rancangan (Liberation Serif, A4, tanpa baris Nama/NIM/Prodi, tanpa em dash/en dash):
+    - `riset/revisi-pasca-sempro/daftar-penelusuran-metode-serupa.pdf` (diverifikasi visual tepat 1 halaman A4)
+    - `riset/revisi-pasca-sempro/daftar-penelusuran-metode-serupa.docx`
+    - `riset/revisi-pasca-sempro/daftar-penelusuran-metode-serupa.md`
+- **Keputusan user:**
+  - Meminta daftar penelusuran penelitian serupa dibuat 1 halaman untuk dilihat dan dicetak berdampingan dengan lembar rancangan.
+- **Tugas berikutnya:** User memeriksa isi `daftar-penelusuran-metode-serupa.pdf` (dan memberi tahu jika ada kata yang mau diubah atau siap di-push ke GitHub), lalu mencetaknya bersama `rancangan-revisi-bu-putri.pdf` untuk diserahkan ke Bu Putri.
+
