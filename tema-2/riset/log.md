@@ -528,7 +528,8 @@
     - `riset/revisi-pasca-sempro/daftar-penelusuran-metode-serupa.pdf` (diverifikasi visual tepat 1 halaman A4)
     - `riset/revisi-pasca-sempro/daftar-penelusuran-metode-serupa.docx`
     - `riset/revisi-pasca-sempro/daftar-penelusuran-metode-serupa.md`
+  - Direvisi sesuai permintaan user: paragraf pengantar sebelum tabel pertama dihapus agar lembar langsung membuka dengan tabel 5 penelitian terdekat, dilanjutkan tabel 8 penelitian lain, dan ditutup kesimpulan singkat di bawah (tetap tepat 1 halaman A4 dengan margin sama persis dengan lembar rancangan).
 - **Keputusan user:**
-  - Meminta daftar penelusuran penelitian serupa dibuat 1 halaman untuk dilihat dan dicetak berdampingan dengan lembar rancangan.
+  - Meminta daftar penelusuran penelitian serupa dibuat 1 halaman tanpa paragraf pembuka sebelum tabel agar ringkas saat dicetak berdampingan dengan lembar rancangan.
 - **Tugas berikutnya:** User memeriksa isi `daftar-penelusuran-metode-serupa.pdf` (dan memberi tahu jika ada kata yang mau diubah atau siap di-push ke GitHub), lalu mencetaknya bersama `rancangan-revisi-bu-putri.pdf` untuk diserahkan ke Bu Putri.
 
