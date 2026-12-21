@@ -507,3 +507,13 @@
 - **Keputusan user:**
   - Meminta seluruh jawaban ditaruh ke file Markdown dan PDF (tidak panjang di chat) supaya nyaman dibaca.
 - **Tugas berikutnya:** User membaca panduan 21 pertanyaan tersebut, lalu menyerahkan lembar 1 halaman (`rancangan-revisi-bu-putri.pdf`) ke Bu Putri untuk persetujuan awal.
+
+
+## 21 Desember 2026 (penyederhanaan lembar 1 halaman rancangan revisi Bu Putri)
+
+- **Yang dikerjakan:**
+  - Menyederhanakan `riset/revisi-pasca-sempro/rancangan-revisi-bu-putri.pdf`, `.docx`, dan `.md` sesuai arahan user: menghapus baris Nama/NIM/Prodi, menghapus judul alternatif di kotak judul, menghapus keterangan Gambar 1, meringkas bagian 5 menjadi **5. PERMOHONAN ARAHAN** (2 poin tanpa kotak centang dan tanpa kolom tanda tangan), serta menambahkan keterangan *"diukur setelah menerima penjelasan petugas saat pendaftaran"* pada definisi Variabel Terikat (`Y`).
+  - Memverifikasi visual hasil PDF tetap tepat 1 halaman A4 yang rapi dan lega dibaca.
+- **Keputusan user:**
+  - Tetap memakai nama variabel terikat **Sikap terhadap Masa Tunggu Keberangkatan** (diukur setelah penjelasan petugas saat pendaftaran) dan menyimpan opsi judul alternatif untuk disampaikan lisan bila diperlukan.
+- **Tugas berikutnya:** User menyerahkan `rancangan-revisi-bu-putri.pdf` (beserta lampiran PDF Ronauli dkk., 2016) kepada Bu Putri untuk persetujuan awal sebelum merombak naskah lengkap `proposal/proposal.md`.
