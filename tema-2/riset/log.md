@@ -533,3 +533,15 @@
   - Meminta daftar penelusuran penelitian serupa dibuat 1 halaman tanpa paragraf pembuka sebelum tabel agar ringkas saat dicetak berdampingan dengan lembar rancangan.
 - **Tugas berikutnya:** User memeriksa isi `daftar-penelusuran-metode-serupa.pdf` (dan memberi tahu jika ada kata yang mau diubah atau siap di-push ke GitHub), lalu mencetaknya bersama `rancangan-revisi-bu-putri.pdf` untuk diserahkan ke Bu Putri.
 
+
+## 21 Desember 2026 (ACC awal Penelaah 1 Bu Putri dan tambahan jalur korelasi ganda)
+
+- **Hasil pertemuan dengan Bu Putri (dilaporkan user + foto `riset/revisi-pasca-sempro/foto-acc-skema-bu-putri.jpg`):**
+  - Bu Putri **menyetujui** rancangan revisi `X1, X2 -> 1 Y (Sikap)` ("Iya, sok lanjutin"). Judul, variabel `X1` (*seeking*), `X2` (*scanning*), `Y` (Sikap calon jemaah haji terhadap masa tunggu keberangkatan, 1 skor total), dan alur uji normalitas -> KPPM (cadangan Rank Spearman) tidak dicoret.
+  - Pada Gambar 1 (Skema Alur Penelitian Baru), Bu Putri menambahkan garis penghubung vertikal antara `X1` dan `X2` lalu menarik garis horizontal ke `Y`, sehingga jalur pengujian menjadi 3: (1) `X1 -> Y` (KPPM), (2) `X2 -> Y` (KPPM), dan (3) `X1` dan `X2` bersama-sama menuju `Y` (**Korelasi Ganda / R**).
+  - Bu Putri menyebut rumusan masalah dapat menjadi **3** (sesuai 3 jalur pengujian).
+- **Keputusan user:**
+  - Merombak penuh `proposal/proposal.md` dan kuesioner sesuai rancangan yang disetujui Bu Putri (target selesai dalam 2 hari, Rabu 23 Desember 2026), lalu meminta tanda tangan Bu Putri terlebih dahulu sebelum menghadap Bu Shilah (Penelaah 2) dengan naskah baru.
+- **Tugas berikutnya:** Memutuskan 1 per 1 rincian sebelum merombak `proposal.md` (pertama: 3 rumusan masalah hubungan saja vs 6 rumusan), mengecek rujukan metodologi Korelasi Ganda, menyusun ulang teori/kuesioner Y Sikap, lalu merombak naskah lengkap dan membangun ulang `output/proposal.docx`.
+
+

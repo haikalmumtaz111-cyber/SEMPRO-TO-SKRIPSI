@@ -1,19 +1,22 @@
 # Status Keputusan Penelitian (Tema 2)
 
-Diperbarui: 16 Desember 2026
+Diperbarui: 21 Desember 2026
 
-## Status Pasca-Seminar (13 sampai 16 Desember 2026)
+## Status Pasca-Seminar (13 sampai 21 Desember 2026)
 
-- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai subbab E di `proposal.md`. Revisi 2 (penjelasan maksud "item-item" agar tidak bias) **ditunda sementara** atas permintaan user.
-- **Penelaah 1 (Bu Putri):** Rekaman lisan (6 menit 46 detik) dan foto coretan naskah (sampul, hal. 7, 8, 9) sudah dibedah lengkap. Dua catatan bernomor pada Gambar 1 halaman 9:
-  - **Catatan ①:** cari penelitian kuantitatif bermetode serupa (`X -> Y1, Y2, Y3`, `KPPM`); jika tidak ketemu, alternatif cadangannya `X1, X2, X3 -> Y` (`Hubungan / KPPM`).
-  - **Catatan ②:** `Respon` pada kotak Y1, Y2, Y3 dicoret dan ditulis `Sikap` (terkait pertanyaan lisan Bu Putri: apakah sikap sama dengan respons, karena naskah mengutip Breckler 1984). Jika tidak diubah jadi Sikap, diminta mencari penelitian yang juga membahas Respons.
-- **Hasil penelusuran (13 Desember 2026):** Lebih dari 150 kandidat OpenAlex dicek dan lebih dari 10 PDF lengkap dibaca. Belum ditemukan satu artikel yang memenuhi keempat syarat sekaligus (1 X saja, Y bernama Respons, 3 Y terpisah, dan KPPM), tetapi ditemukan **5 PDF terverifikasi** yang mencakup pola dan variabel tersebut (tersimpan di `tema-2/riset/revisi-pasca-sempro/pdf-rujukan/`): Ronauli dkk. (2016, UNPAD), Fadhillah (2025, UIN Walisongo), Triaputri & Muljono (2022, IPB), Panosa dkk. (2019, UNPAD), dan Pramudita dkk. (2023, UNDIP).
-- **Keputusan user (15 sampai 16 Desember 2026):**
-  1. Memilih **Pilihan A (susun rancangan 1 halaman dulu untuk ACC awal Bu Putri sebelum merombak seluruh `proposal.md`)** agar tidak kerja dua kali.
-  2. Memilih **Rancangan 1: `X1, X2 -> 1 Y (Sikap)`** (`X1` pencarian informasi/*seeking*, `X2` paparan informasi tidak sengaja/*scanning*, `Y` 1 skor total sikap calon jemaah terhadap masa tunggu keberangkatan mencakup kognitif, afektif, dan konatif menurut Breckler 1984, diuji dengan KPPM dan cadangan Rank Spearman).
-  3. Lembar usulan rancangan 1 halaman siap cetak sudah dibuat di `tema-2/riset/revisi-pasca-sempro/` dalam format `.pdf`, `.docx`, dan `.md`, lengkap dengan diagram baru `skema-rancangan-1.png` dan panduan latihan tanya jawab berlapis `latihan-tanya-jawab-bu-putri.md`. Naskah `proposal/proposal.md` **belum dirombak** menunggu ACC awal Bu Putri.
-- **Tugas berikutnya:** User memeriksa lembar rancangan 1 halaman lalu menyerahkannya (cetak atau lewat WA, disertai PDF Ronauli dkk. 2016) ke Bu Putri untuk persetujuan awal. Begitu ACC, baru merombak penuh `proposal/proposal.md` dan kuesioner Y.
+- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai subbab E di `proposal.md`. Revisi 2 (penjelasan maksud "item-item" agar tidak bias) **ditunda sementara** sampai perombakan proposal selesai dan ditandatangani Penelaah 1 (Bu Putri), lalu user menghadap Bu Shilah dengan naskah baru.
+- **Penelaah 1 (Bu Putri), ACC AWAL DITERIMA (21 Desember 2026):**
+  - User menyerahkan lembar 1 halaman `rancangan-revisi-bu-putri.pdf` dan menjelaskan hasil penelusuran metode serupa serta perubahan variabel Y dari *Respons* ke **Sikap** (Breckler, 1984).
+  - **Keputusan Bu Putri:** **Menyetujui** arah rancangan baru **`X1, X2 -> 1 Y (Sikap)`** ("Iya, sok lanjutin"). Judul, `X1` (*seeking*), `X2` (*scanning*), `Y` (Sikap calon jemaah haji terhadap masa tunggu keberangkatan, 1 skor total), dan alur uji normalitas -> KPPM (cadangan Rank Spearman) tidak dicoret.
+  - **Tambahan arahan Bu Putri (bukti foto di `riset/revisi-pasca-sempro/foto-acc-skema-bu-putri.jpg`):**
+    1. Menambahkan garis penghubung `X1` dan `X2` secara bersama-sama menuju `Y` pada Gambar 1 (pola 3 jalur: `X1 -> Y`, `X2 -> Y`, dan `X1 & X2 bersama-sama -> Y` memakai **Korelasi Ganda / R**).
+    2. Menyebut rumusan masalah bisa menjadi **3** (3 rumusan hubungan: `X1 -> Y`, `X2 -> Y`, dan `X1 & X2 -> Y`).
+  - Naskah lengkap belum diminta tanda tangan; tanda tangan diminta setelah `proposal/proposal.md` dirombak penuh sesuai rancangan yang disetujui.
+- **Target user:** Menyelesaikan perombakan lengkap `proposal/proposal.md`, kuesioner Y, dan `output/proposal.docx` dalam 2 hari (target **Rabu, 23 Desember 2026**), lalu meminta tanda tangan Bu Putri dan lanjut menghadap Bu Shilah.
+- **Keputusan terbuka terdekat sebelum mulai merombak `proposal.md`:**
+  1. Jumlah rumusan masalah (3 rumusan hubungan saja sesuai ucapan Bu Putri, atau 6 rumusan: 3 deskriptif + 3 hubungan).
+  2. Cek rujukan buku metodologi untuk **Korelasi Ganda** dan **uji normalitas** (cek Machali 2021 atau buku metodologi lain di Drive user).
+  3. Susun ulang teori Kerangka Pemikiran (teori mana yang tetap dipakai dan mana yang dilepas karena Y kini Sikap, bukan terkejut/khawatir) serta butir kuesioner Y Sikap.
 
 ## Cara kerja tema 2
 
