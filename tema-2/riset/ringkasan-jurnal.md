@@ -286,16 +286,39 @@ tentang suatu layanan dibentuk antara lain oleh informasi dari luar, termasuk ce
 
 ---
 
-## Peta teori dalam satu tabel
+## 9. Hornik, Parvanta, Mello, Freres, Kelly, & Schwartz (2013): cara kerja seeking dan scanning
+
+Effects of scanning (routine health information exposure) on cancer screening and prevention behaviors in the general population. *Journal of Health Communication, 18*(12), 1422-1435. DOI: `10.1080/10810730.2013.798381`. Naskah lengkap resmi NIH Public Access Author Manuscript (`PMC4235954` / `nihms-641947.PDF`) diunduh user dan dicek halaman aslinya pada 21 Desember 2026. Nomor halaman di bawah adalah halaman naskah resmi PMC tersebut.
+
+**Ini penelitian apa.** Survei longitudinal nasional di Amerika, orang dewasa usia 40 sampai 70 tahun (`N = 2.489` tahap 1, `1.812` tahap 2 setahun kemudian), untuk menguji dampak *scanning* dari sumber nonmedis terhadap enam perilaku pencegahan dan deteksi kanker (hlm. 1, 4).
+
+**Isi inti (fakta).**
+- *Seeking* biasanya dilakukan orang yang sedang mengambil keputusan; informasi yang dicari dapat membantu pengambilan keputusan, mengurangi ketidakpastian, meredakan kecemasan, atau memperkuat keyakinan atas keputusan yang sudah dibuat (hlm. 2).
+- Walau satu kali *seeking* bisa lebih kuat daripada satu kali *scanning*, *scanning* terjadi jauh lebih sering dan menjangkau lebih banyak orang, sehingga paparan berulang secara kumulatif tetap dapat berperan besar (hlm. 2).
+- Tiga mekanisme yang diajukan untuk menjelaskan cara kerja *scanning* (hlm. 3):
+  1. **Memperoleh informasi baru (*new information acquisition*):** menambah peluang menerima dan mengingat informasi baru (manfaat, risiko, dukungan pihak berwenang, atau cara melakukannya).
+  2. **Penguatan norma (*normative reinforcement*):** informasi yang muncul berulang di berbagai sumber menumbuhkan keyakinan bahwa kebanyakan orang lain juga menjalaninya atau hal itu memang wajar/diharapkan.
+  3. **Pengingat (*reminding*):** paparan berulang membuat alasan dan pertimbangan lebih mudah muncul di pikiran saat mengambil keputusan.
+
+**Buat penelitian lu.** Menjelaskan langsung *kenapa* `X1` (*seeking*) dan `X2` (*scanning*) bisa berhubungan dengan sikap calon jemaah terhadap masa tunggu. Pak Budi yang sengaja mencari info (`X1`) jadi lebih pasti dan yakin atas keputusannya. Pak Budi yang sering melihat/mendengar info masa tunggu tanpa mencari (`X2`) lama-lama menganggap antrean panjang itu hal yang umum dijalani banyak orang (*normative reinforcement*) dan terus teringat pertimbangannya.
+
+**Batas.** Konteksnya perilaku kesehatan di Amerika. Penulis sendiri mengakui secara terang bahwa ketiga mekanisme tersebut diajukan secara konseptual dan belum diuji seluruhnya secara sistematis di penelitian ini (hlm. 3; hanya keyakinan norma deskriptif yang diuji sebagian di bagian diskusi). Nomor halaman yang dikutip adalah halaman naskah resmi PMC (`nihms-641947.PDF`), bukan halaman cetak jurnal (`1422-1435`), sehingga tautan PMC ikut dicantumkan di Daftar Pustaka.
+
+**Buka sendiri.** Halaman 1 (abstrak), halaman 2 (paragraf *seeking* dan efek kumulatif *scanning*), dan halaman 3 (paragraf 3 mekanisme *scanning* serta kalimat batas di bawahnya).
+
+**Satu kalimat buat pembimbing.** "Menurut Hornik dkk. (2013), pencarian sengaja membantu mengurangi ketidakpastian dan memperkuat keyakinan, sedangkan paparan tidak sengaja bekerja lewat informasi baru, penguatan anggapan bahwa hal itu wajar dijalani banyak orang, dan pengingat berulang."
+
+---
+
+## Peta teori dalam satu tabel (diperbarui pasca-ACC Bu Putri, 21 Desember 2026)
 
 | Bagian | Rujukan | Dipakai untuk | Yang tidak boleh diklaim |
 |---|---|---|---|
-| X | Niederdeppe dkk. (2007), Kelly dkk. (2009) | definisi dan cara ukur seeking, scanning | butir sudah valid untuk konteks haji |
-| Y kognitif | Eveland (2001) | paham lewat pemrosesan informasi | paparan otomatis menaikkan pemahaman |
-| Y afektif | Roseman, Antoniou, & Jose (1996) | terkejut, khawatir, tenang lewat appraisal | menguji teori appraisal |
-| Y konatif | Ajzen (1991) | konsep niat | menguji TPB |
-| Struktur Y | Breckler (1984) | Y tiga komponen | tiga dimensi pasti terpisah bersih |
-| X ke Y | Lewis dkk. (2024) | seeking, scanning berasosiasi dengan sikap dan niat | angka korelasinya |
+| X1 & X2 | Niederdeppe dkk. (2007), Kelly dkk. (2009) | definisi dan cara ukur seeking (X1) dan scanning (X2) | butir sudah valid untuk konteks haji |
+| Cara kerja X1 & X2 | Hornik dkk. (2013), Zeithaml dkk. (1993) | mengurangi ketidakpastian, 3 mekanisme scanning, perkiraan awal layanan | mekanisme internal ikut diukur/diuji |
+| Bukti empiris X ke Sikap | Lewis dkk. (2024) | meta-analisis hubungan seeking (r = 0,11) dan scanning (r = 0,10) dengan sikap | angka besar di konteks haji |
+| Struktur Y (Sikap) | Breckler (1984) | definisi sikap tiga komponen (kognitif, afektif, konatif) sebagai 1 skor sikap | tiga komponen pasti terpisah bersih |
+| Acuan metode KPPM | Ronauli dkk. (2016) | contoh pengujian KPPM tanpa regresi untuk X1, X2 ke sikap | penelitian terdahulu bertopik haji |
 
 ## Lubang yang masih ada
 

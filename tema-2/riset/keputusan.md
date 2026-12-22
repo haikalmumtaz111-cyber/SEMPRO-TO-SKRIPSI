@@ -1,22 +1,19 @@
 # Status Keputusan Penelitian (Tema 2)
 
-Diperbarui: 21 Desember 2026
+Diperbarui: 22 Desember 2026
 
-## Status Pasca-Seminar (13 sampai 21 Desember 2026)
+## Status Pasca-Seminar (13 sampai 22 Desember 2026)
 
-- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai subbab E di `proposal.md`. Revisi 2 (penjelasan maksud "item-item" agar tidak bias) **ditunda sementara** sampai perombakan proposal selesai dan ditandatangani Penelaah 1 (Bu Putri), lalu user menghadap Bu Shilah dengan naskah baru.
+- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai subbab E di `proposal.md` dan sudah disesuaikan istilahnya ke variabel Sikap. Revisi 2 (penjelasan maksud "item-item" agar tidak bias) sudah diantisipasi langsung melalui perombakan kuesioner Y Sikap yang konkret, satu cara baca, dan penjelasannya di Subbab F. User akan menghadap Bu Shilah setelah mendapat tanda tangan Penelaah 1 (Bu Putri).
 - **Penelaah 1 (Bu Putri), ACC AWAL DITERIMA (21 Desember 2026):**
-  - User menyerahkan lembar 1 halaman `rancangan-revisi-bu-putri.pdf` dan menjelaskan hasil penelusuran metode serupa serta perubahan variabel Y dari *Respons* ke **Sikap** (Breckler, 1984).
-  - **Keputusan Bu Putri:** **Menyetujui** arah rancangan baru **`X1, X2 -> 1 Y (Sikap)`** ("Iya, sok lanjutin"). Judul, `X1` (*seeking*), `X2` (*scanning*), `Y` (Sikap calon jemaah haji terhadap masa tunggu keberangkatan, 1 skor total), dan alur uji normalitas -> KPPM (cadangan Rank Spearman) tidak dicoret.
-  - **Tambahan arahan Bu Putri (bukti foto di `riset/revisi-pasca-sempro/foto-acc-skema-bu-putri.jpg`):**
-    1. Menambahkan garis penghubung `X1` dan `X2` secara bersama-sama menuju `Y` pada Gambar 1 (pola 3 jalur: `X1 -> Y`, `X2 -> Y`, dan `X1 & X2 bersama-sama -> Y` memakai **Korelasi Ganda / R**).
-    2. Menyebut rumusan masalah bisa menjadi **3** (3 rumusan hubungan: `X1 -> Y`, `X2 -> Y`, dan `X1 & X2 -> Y`).
-  - Naskah lengkap belum diminta tanda tangan; tanda tangan diminta setelah `proposal/proposal.md` dirombak penuh sesuai rancangan yang disetujui.
-- **Target user:** Menyelesaikan perombakan lengkap `proposal/proposal.md`, kuesioner Y, dan `output/proposal.docx` dalam 2 hari (target **Rabu, 23 Desember 2026**), lalu meminta tanda tangan Bu Putri dan lanjut menghadap Bu Shilah.
-- **Keputusan terbuka terdekat sebelum mulai merombak `proposal.md`:**
-  1. Jumlah rumusan masalah (3 rumusan hubungan saja sesuai ucapan Bu Putri, atau 6 rumusan: 3 deskriptif + 3 hubungan).
-  2. Cek rujukan buku metodologi untuk **Korelasi Ganda** dan **uji normalitas** (cek Machali 2021 atau buku metodologi lain di Drive user).
-  3. Susun ulang teori Kerangka Pemikiran (teori mana yang tetap dipakai dan mana yang dilepas karena Y kini Sikap, bukan terkejut/khawatir) serta butir kuesioner Y Sikap.
+  - Bu Putri menyetujui arah rancangan baru **`X1, X2 -> 1 Y (Sikap)`** ("Iya, sok lanjutin"), tetap memakai **"Hubungan"** (bukan Pengaruh), dengan tambahan garis **simultan** (Korelasi Ganda `R`) pada skema (`riset/revisi-pasca-sempro/foto-acc-skema-bu-putri.jpg`) dan **3 rumusan masalah**.
+- **Keputusan perombakan yang sudah dikunci (21 sampai 22 Desember 2026):**
+  1. **Rumusan masalah dan tujuan:** **Pilihan A (3 rumusan masalah hubungan saja + 3 tujuan + 3 pasang hipotesis)** mengikuti ucapan Bu Putri (`X1 -> Y` parsial, `X2 -> Y` parsial, dan `X1 & X2 bersama-sama -> Y` simultan). Gambaran deskriptif `X1`, `X2`, dan `Y` tetap disajikan di analisis deskriptif.
+  2. **Susunan teori Kerangka Pemikiran (Subbab F):** **Pilihan A**, yaitu **Niederdeppe dkk. (2007)** & **Kelly dkk. (2009)** untuk `X1`/`X2`, **Hornik dkk. (2013:2-3)** (PDF resmi `nihms-641947.PDF` / `PMC4235954`) + **Zeithaml dkk. (1993:9)** + **Lewis dkk. (2024:468, 472-475)** untuk jembatan `X1`/`X2` ke sikap, dan **Breckler (1984:1191)** untuk `Y` (Sikap 3 komponen). Acuan metode KPPM ke sikap: **Ronauli dkk. (2016:125)**. Teori lama **Eveland (2001)**, **Roseman dkk. (1996)**, **Ajzen (1991)**, dan **McGuire (1989)** dilepas.
+  3. **Rujukan metodologi (Machali, 2021 di Drive user):** Slovin hlm. 82, Uji Normalitas Kolmogorov-Smirnov hlm. 114 & 118, Rank Spearman hlm. 151, KPPM hlm. 156, Korelasi Ganda (`R` dan `Sig. F Change` pada taraf signifikansi 0,05) hlm. 175 serta 178 sampai 181.
+  4. **Kuesioner `Y` (Sikap):** **Pilihan A (9 butir searah positif `B1` sampai `B9`, 3 per komponen Breckler, tanpa kata "terkejut" dan "khawatir")**, total 16 butir kuesioner (`4` `X1` + `3` `X2` + `9` `Y`). Soal benar-salah Bagian E lama dihapus.
+- **Status perombakan naskah (22 Desember 2026):** **SELESAI.** `proposal/sampul.json`, `proposal/gambar/skema-alur.png` (3 jalur sesuai coretan Bu Putri), `proposal/proposal.md` (bersih dari `[PERLU ...]`, lolos semua ambang `metrik.py`), dan `output/proposal.docx` sudah dibangun ulang.
+- **Tugas berikutnya:** User memeriksa isi naskah dan tampilan Word (`output/proposal.docx`, cek manual halaman judul, nomor halaman, tabel, pemenggalan halaman), lalu mencetak dan meminta tanda tangan Bu Putri (target Rabu, 23 Desember 2026), kemudian lanjut menghadap Bu Shilah.
 
 ## Cara kerja tema 2
 

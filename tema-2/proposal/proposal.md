@@ -1,51 +1,47 @@
 <!-- Naskah proposal kuantitatif FDK, tema 2. Urutan mengikuti Panduan KTI FDK. Penomoran A, 1, a mengikuti naskah tema 1. Judul ditulis sampul.py di awal halaman isi. -->
-<!-- Draf pertama, 11 November 2026. Bahan: tema-2/riset/kerangka-konseptual.md, matriks-operasionalisasi.md, metode.md, penelitian-terdahulu.md, kuesioner-tentatif.md. -->
+<!-- Revisi pasca-seminar sesuai ACC awal Penelaah 1 (Bu Putri, 21 Desember 2026): pola X1 (seeking), X2 (scanning) menuju 1 Y (Sikap terhadap masa tunggu keberangkatan), uji parsial KPPM (cadangan Rank Spearman) dan uji simultan Korelasi Ganda (R). -->
 
 # A. Latar Belakang Masalah
 
 Calon jemaah haji reguler di Indonesia menunggu sangat lama sejak mendaftar sampai berangkat. Kementerian Haji dan Umrah mengubah formula penghitungan antrean, dan hasilnya menunjukkan rata-rata antrean haji di seluruh Indonesia mencapai 26 tahun. Kementerian juga memvalidasi 5,7 juta data jemaah dan menemukan sekitar 400 ribu data tidak valid. Pemerintah menyatakan akan terus membenahi data agar calon jemaah memperoleh informasi masa tunggu yang lebih akurat (Sekretariat Kabinet Republik Indonesia, 2026). Perubahan formula itu lahir pada masa peralihan kelembagaan. Pemerintah menerbitkan Peraturan Presiden Nomor 92 Tahun 2025 tentang Kementerian Haji dan Umrah, dan pada masa pengamatan peneliti tahun 2026 layanan pendaftaran haji di Kabupaten Bandung sudah berjalan di kantor kementerian tersebut. Lamanya masa tunggu menjadi salah satu informasi pertama yang diterima seseorang ketika ia mendaftar haji.
 
-Informasi masa tunggu tidak hanya beredar di kantor layanan haji. Ardiansyah (2026:79) mencatat bahwa di Kabupaten Bandung banyak jemaah menerima penjelasan pertama tentang kebijakan masa tunggu dari pembimbing Kelompok Bimbingan Ibadah Haji dan Umrah (KBIHU), bukan dari petugas kementerian. Jemaah dalam penelitian itu sudah terdaftar sehingga temuannya belum menggambarkan orang yang baru akan mendaftar. Sebelum mendaftar, sebagian calon jemaah sudah membacanya di media sosial dan portal berita, mendengarnya dari keluarga atau tetangga, atau sengaja datang ke kantor untuk bertanya. Sebagian lain baru mengetahuinya pada hari pendaftaran. Niederdeppe, et al. (2007:155) membedakan dua cara orang memperoleh informasi. Cara pertama adalah *information seeking*, yaitu usaha aktif mencari informasi tertentu di luar kebiasaan sehari-hari. Cara kedua adalah *information scanning*, yaitu informasi yang diperoleh di dalam kebiasaan sehari-hari tanpa dicari dengan sengaja. Calon jemaah, dengan demikian, datang ke kantor dengan bekal informasi yang tidak sama.
+Informasi masa tunggu tidak hanya beredar di kantor layanan haji. Ardiansyah (2026:79) mencatat bahwa di Kabupaten Bandung banyak jemaah menerima penjelasan pertama tentang kebijakan masa tunggu dari pembimbing Kelompok Bimbingan Ibadah Haji dan Umrah (KBIHU), bukan dari petugas kementerian. Jemaah dalam penelitian itu sudah terdaftar sehingga temuannya belum menggambarkan orang yang baru akan mendaftar. Sebelum mendaftar, sebagian calon jemaah sudah membacanya di media sosial dan portal berita, mendengarnya dari keluarga atau tetangga, atau sengaja datang ke kantor untuk bertanya. Sebagian lain baru mengetahuinya pada hari pendaftaran. Niederdeppe, et al. (2007:155) membedakan dua cara orang memperoleh informasi. Cara pertama adalah *information seeking* (pencarian informasi secara sengaja), yaitu usaha aktif mencari informasi tertentu di luar kebiasaan sehari-hari. Cara kedua adalah *information scanning* (paparan informasi tidak sengaja), yaitu informasi yang diperoleh di dalam kebiasaan sehari-hari tanpa dicari dengan sengaja. Calon jemaah, dengan demikian, datang ke kantor dengan bekal informasi yang tidak sama.
 
-Peneliti mengamati gejala ini selama Praktik Profesi Mahasiswa di Kantor Kementerian Haji dan Umrah Kabupaten Bandung pada Februari sampai Juni 2026. Pendaftaran berlangsung melalui penerimaan berkas, perekaman data dalam Sistem Informasi dan Komputerisasi Haji Terpadu (SISKOHAT), verifikasi, pemotretan, lalu penyerahan Surat Pendaftaran Pergi Haji (SPPH). Pada saat penyerahan dokumen itu petugas menyampaikan estimasi keberangkatan dan cara mengeceknya melalui aplikasi Satu Haji. Selama masa pengamatan, masa tunggu yang disampaikan petugas sekitar 26 tahun, dan calon jemaah diberi tahu bahwa estimasi baru dapat dicek tiga hari setelah mendaftar. Respons calon jemaah terhadap penjelasan itu beragam. Sebagian tampak terkejut, sebagian khawatir karena usia, sebagian tenang, dan sebagian menanggapinya biasa saja. Ada yang bertanya tentang kemungkinan percepatan keberangkatan, dan ada yang menyatakan akan mengecek estimasinya sendiri. Sebagian calon jemaah sudah mengetahui cara mengecek estimasi, sedangkan sebagian lain belum. Uraian ini merupakan pengamatan awal peneliti, bukan data penelitian.
+Peneliti mengamati gejala ini selama Praktik Profesi Mahasiswa di Kantor Kementerian Haji dan Umrah Kabupaten Bandung pada Februari sampai Juni 2026. Pendaftaran berlangsung melalui penerimaan berkas, perekaman data dalam Sistem Informasi dan Komputerisasi Haji Terpadu (SISKOHAT), verifikasi, pemotretan, lalu penyerahan Surat Pendaftaran Pergi Haji (SPPH). Pada saat penyerahan dokumen itu petugas menyampaikan estimasi keberangkatan dan cara mengeceknya melalui aplikasi Satu Haji. Selama masa pengamatan, masa tunggu yang disampaikan petugas sekitar 26 tahun, dan calon jemaah diberi tahu bahwa estimasi baru dapat dicek tiga hari setelah mendaftar. Tanggapan calon jemaah terhadap penjelasan itu beragam. Sebagian tampak tenang dan menanggapinya biasa saja, sebagian tampak gelisah memikirkan usia sampai menanyakan kemungkinan percepatan keberangkatan, dan sebagian lain menyatakan akan mengecek estimasinya sendiri. Perbedaan tanggapan tersebut memberi petunjuk awal bahwa sikap calon jemaah terhadap masa tunggu keberangkatan tidak seragam; ada yang merasa berat dan ada yang menerima serta siap menjalaninya. Uraian ini adalah pengamatan awal peneliti, bukan data penelitian.
 
-Perbedaan respons tersebut diduga berkaitan dengan bekal informasi yang dibawa calon jemaah. Zeithaml, et al. (1993:9) mengemukakan bahwa perkiraan seseorang tentang layanan yang akan diterimanya dibentuk antara lain oleh informasi dari luar, termasuk cerita dari orang lain. Roseman, et al. (1996:257) menemukan bahwa kejadian yang dinilai tidak terduga memunculkan rasa terkejut. Kedua sumber itu berasal dari konteks lain, yaitu layanan komersial dan psikologi emosi sehingga penerapannya pada calon jemaah haji masih berupa dugaan. Apabila dugaan itu benar, calon jemaah yang lebih sering terpapar informasi masa tunggu sebelum mendaftar akan menanggapi penjelasan petugas secara berbeda daripada calon jemaah yang jarang atau belum pernah terpapar. Di luar konteks haji, meta-analisis Lewis, et al. (2024:468) atas 21 penelitian dengan 39.510 responden menemukan bahwa *seeking* dan *scanning* informasi kesehatan berasosiasi dengan sikap dan niat berperilaku.
+Perbedaan sikap tersebut diduga berkaitan dengan pengalaman calon jemaah memperoleh informasi sebelum mendaftar. Zeithaml, et al. (1993:9) mengemukakan bahwa perkiraan seseorang tentang layanan yang akan diterimanya dibentuk antara lain oleh informasi dari luar, baik diperoleh secara aktif maupun pasif, termasuk cerita orang lain. Hornik, et al. (2013:2) menyatakan bahwa pencarian informasi secara sengaja dapat mengurangi ketidakpastian dan memperkuat keyakinan atas keputusan yang diambil. Sementara itu, paparan informasi tidak sengaja yang berulang dapat menambah informasi baru, menguatkan pandangan bahwa suatu keadaan umum dijalani banyak orang, serta menjadi pengingat (Hornik, et al., 2013:3). Kedua sumber itu berasal dari konteks layanan komersial dan kesehatan sehingga penerapannya pada calon jemaah haji masih berupa dugaan. Di luar konteks haji, meta-analisis Lewis, et al. (2024:468, 473) atas 21 penelitian dengan 39.510 responden menemukan bahwa *seeking* (r = 0,11) dan *scanning* (r = 0,10) informasi kesehatan sama-sama berhubungan positif dan signifikan dengan sikap terkait topik.
 
-Penelitian tentang haji yang ditelusuri peneliti belum mengkaji kaitan tersebut. Dampak kebijakan masa tunggu terhadap jemaah diteliti Ardiansyah (2026:5), sedangkan masa tunggu sebagai faktor minat masyarakat untuk mendaftar atau berhaji diteliti Budiarti (2025:7) dan Al-Anwari (2026:10). Informasi dan komunikasi haji diteliti dalam hubungannya dengan pemahaman jemaah yang sudah berangkat (Ginting, 2025:7; Fitriyani, 2025:5), sedangkan pelayanan pendaftaran diteliti dalam hubungannya dengan kepuasan calon jemaah (Sukmawijaya, 2024:4). Dari penelitian yang ditelusuri itu, belum ditemukan penelitian yang mengukur informasi masa tunggu yang diperoleh calon jemaah sebelum memutuskan mendaftar, lalu menghubungkannya dengan respons mereka setelah menerima penjelasan petugas. Penelusuran ini terbatas pada repositori satu perguruan tinggi dan satu basis data sehingga pernyataan tersebut tidak berarti penelitian serupa tidak ada.
+Penelitian tentang haji yang ditelusuri peneliti belum mengkaji kaitan tersebut. Dampak kebijakan masa tunggu terhadap jemaah diteliti Ardiansyah (2026:5), sedangkan masa tunggu sebagai faktor minat masyarakat untuk mendaftar atau berhaji diteliti Budiarti (2025:7) dan Al-Anwari (2026:10). Informasi dan komunikasi haji diteliti dalam hubungannya dengan pemahaman jemaah yang sudah berangkat (Ginting, 2025:7; Fitriyani, 2025:5), sedangkan pelayanan pendaftaran diteliti dalam hubungannya dengan kepuasan calon jemaah (Sukmawijaya, 2024:4). Belum ditemukan penelitian yang membedakan pencarian informasi sengaja dan paparan informasi tidak sengaja sebelum memutuskan mendaftar. Penelitian yang menghubungkan keduanya dengan sikap calon jemaah terhadap masa tunggu setelah penjelasan petugas juga belum ditemukan. Penelusuran ini terbatas pada repositori satu perguruan tinggi dan satu basis data sehingga pernyataan tersebut tidak berarti penelitian serupa tidak ada.
 
-Kaitan itu perlu dikaji karena dua alasan. Bagi kajian manajemen haji dan umrah, penelitian ini menambahkan satu hal yang belum banyak diperhatikan, yaitu pengalaman calon jemaah memperoleh informasi sebelum ia berhadapan dengan petugas. Bagi kantor layanan, hasilnya dapat menjadi bahan untuk menimbang cara menyampaikan informasi masa tunggu kepada pendaftar yang bekal informasinya berbeda-beda. Atas dasar itu, penelitian ini mengkaji hubungan paparan informasi sebelum pendaftaran dengan respons calon jemaah haji terhadap informasi masa tunggu keberangkatan di Kantor Kementerian Haji dan Umrah Kabupaten Bandung.
+Kaitan itu perlu dikaji karena dua alasan. Bagi kajian manajemen haji dan umrah, penelitian ini menambahkan satu sisi yang belum banyak diperhatikan, yaitu pengalaman calon jemaah memperoleh informasi sebelum ia berhadapan dengan petugas pendaftaran. Bagi kantor layanan, hasilnya dapat menjadi bahan pertimbangan dalam menyampaikan informasi masa tunggu kepada pendaftar yang bekal informasinya berbeda-beda. Atas dasar itu, penelitian ini mengkaji hubungan paparan informasi sebelum pendaftaran dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan di Kantor Kementerian Haji dan Umrah Kabupaten Bandung.
 
 # B. Perumusan Masalah
 
-Calon jemaah haji menerima penjelasan tentang masa tunggu dari petugas pada saat pendaftaran, tetapi mereka datang dengan pengalaman memperoleh informasi yang berbeda-beda. Belum diketahui apakah perbedaan pengalaman itu berkaitan dengan pemahaman, reaksi emosi, dan niat mereka setelah menerima penjelasan petugas. Masalah penelitian ini adalah ada tidaknya hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+Calon jemaah haji menerima penjelasan tentang masa tunggu dari petugas pada saat pendaftaran, tetapi mereka datang dengan pengalaman mencari dan menerima informasi yang berbeda-beda. Belum diketahui apakah pencarian informasi sengaja dan paparan informasi tidak sengaja sebelum mendaftar berhubungan dengan sikap mereka setelah penjelasan petugas. Hubungan tersebut perlu diperiksa baik secara sendiri-sendiri maupun secara bersama-sama. Masalah penelitian ini adalah ada tidaknya hubungan antara pencarian informasi dan paparan informasi tidak sengaja sebelum memutuskan mendaftar, secara parsial maupun simultan, dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-Rumusan tersebut dirinci menjadi lima pertanyaan penelitian.
+Rumusan tersebut dirinci menjadi tiga pertanyaan penelitian.
 
-1) Bagaimana paparan informasi masa tunggu yang diperoleh calon jemaah haji sebelum memutuskan mendaftar?
-2) Bagaimana respons kognitif, afektif, dan konatif calon jemaah haji terhadap informasi masa tunggu keberangkatan yang disampaikan petugas?
-3) Apakah terdapat hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons kognitif calon jemaah haji?
-4) Apakah terdapat hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons afektif calon jemaah haji?
-5) Apakah terdapat hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons konatif calon jemaah haji?
+1) Apakah terdapat hubungan antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan?
+2) Apakah terdapat hubungan antara paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan?
+3) Apakah terdapat hubungan antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) secara bersama-sama dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan?
 
 # C. Tujuan Penelitian
 
 Sejalan dengan pertanyaan penelitian, penelitian ini bertujuan untuk:
 
-1) mengetahui paparan informasi masa tunggu yang diperoleh calon jemaah haji sebelum memutuskan mendaftar;
-2) mengetahui respons kognitif, afektif, dan konatif calon jemaah haji terhadap informasi masa tunggu keberangkatan yang disampaikan petugas;
-3) mengetahui ada tidaknya hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons kognitif calon jemaah haji;
-4) mengetahui ada tidaknya hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons afektif calon jemaah haji;
-5) mengetahui ada tidaknya hubungan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons konatif calon jemaah haji.
+1) mengetahui ada tidaknya hubungan antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan;
+2) mengetahui ada tidaknya hubungan antara paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan;
+3) mengetahui ada tidaknya hubungan antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) secara bersama-sama dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
 # D. Kegunaan Penelitian
 
 ## 1. Kegunaan Akademis
 
-Penelitian ini diharapkan menambah kajian manajemen haji dan umrah tentang pelayanan informasi pada tahap pendaftaran. Penelitian ini memakai pembedaan *seeking* dan *scanning* untuk mengukur pengalaman calon jemaah memperoleh informasi, lalu menghubungkannya dengan tiga jenis respons. Hasilnya dapat menjadi bahan bagi penelitian berikutnya yang hendak menguji kaitan tersebut dengan rancangan yang lebih kuat.
+Penelitian ini diharapkan menambah kajian manajemen haji dan umrah tentang pelayanan informasi pada tahap pendaftaran. Penelitian ini memisahkan *seeking* dan *scanning* sebagai dua variabel bebas untuk mengukur pengalaman calon jemaah memperoleh informasi, lalu menghubungkannya secara parsial dan simultan dengan sikap terhadap masa tunggu keberangkatan. Hasilnya dapat menjadi bahan bagi penelitian berikutnya yang hendak menguji kaitan tersebut dengan rancangan yang lebih kuat.
 
 ## 2. Kegunaan Praktis
 
-Bagi Kantor Kementerian Haji dan Umrah Kabupaten Bandung, hasil penelitian ini dapat menjadi bahan pertimbangan dalam menyampaikan informasi masa tunggu kepada pendaftar, misalnya dengan menanyakan lebih dulu apa yang sudah diketahui calon jemaah. Bagi calon jemaah, penelitian ini dapat menjadi gambaran tentang kaitan antara informasi masa tunggu yang diperoleh sebelum mendaftar dan respons mereka ketika menerima penjelasan petugas.
+Bagi Kantor Kementerian Haji dan Umrah Kabupaten Bandung, hasil penelitian ini dapat menjadi bahan pertimbangan dalam menyampaikan informasi masa tunggu kepada pendaftar, misalnya dengan menanyakan lebih dulu apa yang sudah diketahui calon jemaah. Bagi calon jemaah, penelitian ini dapat menjadi gambaran tentang kaitan antara informasi masa tunggu yang diperoleh sebelum mendaftar dan sikap mereka terhadap masa tunggu keberangkatan setelah menerima penjelasan petugas.
 
 # E. Hasil Penelitian Sebelumnya
 
@@ -55,72 +51,68 @@ Masa tunggu haji dibahas dalam tiga penelitian. Ardiansyah (2026:76) meneliti da
 
 Informasi haji dibahas dalam dua penelitian, dan keduanya menghubungkannya dengan pemahaman jemaah. Ginting (2025:106) meneliti 67 jemaah haji KBIHU Thuba Kabupaten Bandung. Ia melaporkan bahwa pelayanan informasi berpengaruh signifikan terhadap pemahaman jemaah (signifikansi 0,001), sedangkan edukasi prosedur haji secara terpisah tidak (signifikansi 0,184). Secara bersama-sama, keduanya menjelaskan 28,3% pemahaman jemaah. Fitriyani (2025:154) meneliti 54 jemaah haji KBIHU Maqdis Bandung dan melaporkan bahwa penggunaan alat bantu komunikasi digital selama ibadah di tanah suci berpengaruh signifikan terhadap pemahaman jemaah (r = 0,696; R² = 0,484). Informasi dalam kedua penelitian itu berasal dari pembimbing KBIHU, dan respondennya jemaah yang sudah berangkat. Calon jemaah yang baru mendaftar tidak termasuk di dalamnya.
 
-Pelayanan pendaftaran haji diteliti Sukmawijaya (2024:84) pada calon jemaah yang mendaftar di Kantor Kementerian Agama Kabupaten Bandung. Ia melaporkan bahwa kualitas pelayanan pendaftaran berpengaruh terhadap kepuasan calon jemaah, dengan koefisien determinasi 85,3%. Dari keenam penelitian, subjek dan tahap layanan dalam penelitian Sukmawijaya paling dekat dengan penelitian ini karena sama-sama menyangkut calon jemaah pada saat pendaftaran di Kabupaten Bandung. Akan tetapi, yang diukur adalah penilaian calon jemaah atas pelayanan dan kepuasannya, bukan informasi masa tunggu yang mereka peroleh sebelum datang dan bukan respons mereka terhadap penjelasan petugas.
+Pelayanan pendaftaran haji diteliti Sukmawijaya (2024:84) pada calon jemaah yang mendaftar di Kantor Kementerian Agama Kabupaten Bandung. Ia melaporkan bahwa kualitas pelayanan pendaftaran berpengaruh terhadap kepuasan calon jemaah, dengan koefisien determinasi 85,3%. Dari keenam penelitian, subjek dan tahap layanan dalam penelitian Sukmawijaya paling dekat dengan penelitian ini karena sama-sama menyangkut calon jemaah pada saat pendaftaran di Kabupaten Bandung. Akan tetapi, yang diukur adalah penilaian calon jemaah atas pelayanan dan kepuasannya, bukan informasi masa tunggu yang mereka peroleh sebelum datang dan bukan sikap mereka terhadap masa tunggu keberangkatan.
 
 Persamaan dan perbedaan keenam penelitian tersebut dengan penelitian ini disajikan pada tabel berikut.
 
 | No. | Peneliti dan judul | Persamaan | Perbedaan |
 |----|--------------------|----------------|----------------|
-| 1 | Ardiansyah (2026), *Dampak kebijakan masa tunggu jemaah di Kementerian Haji dan Umrah Kabupaten Bandung* | Membahas masa tunggu haji dan tanggapan jemaah di Kabupaten Bandung. Membedakan respons kognitif, afektif, dan konatif | Penelitian kualitatif tentang dampak kebijakan. Tidak mengukur informasi yang diperoleh calon jemaah sebelum mendaftar |
+| 1 | Ardiansyah (2026), *Dampak kebijakan masa tunggu jemaah di Kementerian Haji dan Umrah Kabupaten Bandung* | Membahas masa tunggu haji dan tanggapan jemaah di Kabupaten Bandung serta membedakan sisi kognitif, afektif, dan konatif | Penelitian kualitatif tentang dampak kebijakan. Tidak mengukur pencarian informasi dan paparan tidak sengaja sebelum mendaftar serta tidak mengukur sikap secara kuantitatif |
 | 2 | Budiarti (2025), *Pengaruh waiting list dan kondisi finansial terhadap minat masyarakat Kabupaten Cianjur untuk mendaftar sebagai calon jemaah haji reguler* | Membahas masa tunggu haji. Penelitian kuantitatif dengan kuesioner | Masa tunggu menjadi variabel bebas, bukan informasi tentang masa tunggu. Respondennya penduduk muslim Kabupaten Cianjur, bukan calon jemaah pada saat pendaftaran. Variabel terikatnya minat mendaftar |
-| 3 | Al-Anwari (2026), *Pengaruh masa tunggu terhadap minat masyarakat usia produktif dalam melaksanakan ibadah haji di Kabupaten Aceh Tamiang* | Membahas masa tunggu haji. Penelitian kuantitatif. Merujuk Ajzen (1991) | Variabel bebasnya persepsi tentang masa tunggu. Respondennya warga yang sudah mendaftar haji paling sedikit satu tahun, bukan calon jemaah pada saat pendaftaran. *Theory of Planned Behavior* dipakai utuh dengan tiga dimensinya untuk mengukur minat, sedangkan penelitian ini hanya memakai konsep niat |
-| 4 | Ginting (2025), *Pengaruh pelayanan informasi dan edukasi prosedur haji terhadap pemahaman haji di KBIHU Thuba Kabupaten Bandung* | Menghubungkan informasi haji dengan pemahaman. Penelitian kuantitatif di Kabupaten Bandung | Informasi berasal dari pembimbing KBIHU, bukan diperoleh sebelum mendaftar. Respondennya jemaah yang sudah berangkat. Tidak mengukur reaksi emosi dan niat |
-| 5 | Fitriyani (2025), *Pengaruh penggunaan alat bantu komunikasi digital terhadap tingkat pemahaman jemaah dalam pelaksanaan ibadah haji* | Variabel terikatnya pemahaman jemaah. Penelitian kuantitatif | Variabel bebasnya alat bantu komunikasi selama ibadah di tanah suci. Respondennya jemaah yang sudah berangkat |
-| 6 | Sukmawijaya (2024), *Pengaruh kualitas pelayanan pendaftaran haji terhadap kepuasan calon jamaah tahun 2024* | Respondennya calon jemaah pada saat pendaftaran haji di Kabupaten Bandung. Penelitian kuantitatif | Variabelnya kualitas pelayanan dan kepuasan. Tidak mengukur informasi masa tunggu yang diperoleh sebelum mendaftar |
+| 3 | Al-Anwari (2026), *Pengaruh masa tunggu terhadap minat masyarakat usia produktif dalam melaksanakan ibadah haji di Kabupaten Aceh Tamiang* | Membahas masa tunggu haji. Penelitian kuantitatif dengan kuesioner | Variabel bebasnya persepsi tentang masa tunggu. Respondennya warga yang sudah mendaftar haji paling sedikit satu tahun, bukan calon jemaah pada saat pendaftaran. Variabel terikatnya minat melaksanakan ibadah haji, bukan sikap terhadap masa tunggu |
+| 4 | Ginting (2025), *Pengaruh pelayanan informasi dan edukasi prosedur haji terhadap pemahaman haji di KBIHU Thuba Kabupaten Bandung* | Menghubungkan informasi haji dengan jemaah secara kuantitatif di Kabupaten Bandung | Informasi berasal dari pembimbing KBIHU, bukan diperoleh sebelum mendaftar. Respondennya jemaah yang sudah berangkat. Variabel terikatnya pemahaman, bukan sikap terhadap masa tunggu |
+| 5 | Fitriyani (2025), *Pengaruh penggunaan alat bantu komunikasi digital terhadap tingkat pemahaman jemaah dalam pelaksanaan ibadah haji* | Penelitian kuantitatif tentang informasi dan jemaah haji | Variabel bebasnya alat bantu komunikasi selama ibadah di tanah suci. Respondennya jemaah yang sudah berangkat. Variabel terikatnya pemahaman |
+| 6 | Sukmawijaya (2024), *Pengaruh kualitas pelayanan pendaftaran haji terhadap kepuasan calon jamaah tahun 2024* | Respondennya calon jemaah pada saat pendaftaran haji di Kabupaten Bandung. Penelitian kuantitatif | Variabelnya kualitas pelayanan dan kepuasan. Tidak mengukur informasi masa tunggu sebelum mendaftar dan tidak mengukur sikap terhadap masa tunggu |
 
-Dari tinjauan tersebut terlihat bahwa masa tunggu sudah diteliti sebagai kebijakan dan sebagai faktor minat, informasi haji sudah dihubungkan dengan pemahaman jemaah, dan pelayanan pendaftaran sudah dihubungkan dengan kepuasan calon jemaah. Yang belum ditemukan dalam keenamnya adalah penelitian yang mengukur informasi masa tunggu yang diperoleh calon jemaah sebelum memutuskan mendaftar, lalu menghubungkannya dengan respons kognitif, afektif, dan konatif mereka setelah menerima penjelasan petugas. Hal itulah yang dikaji penelitian ini. Pembedanya terletak pada variabel bebas dan pada waktu pengukurannya. Pemahaman sebagai variabel terikat bukan hal baru karena sudah diteliti Ginting (2025:106) dan Fitriyani (2025:154), begitu pula pembagian tiga jenis respons, yang juga dipakai Ardiansyah (2026:33). Tinjauan ini terbatas pada enam skripsi dari satu perguruan tinggi sehingga belum dapat disimpulkan bahwa penelitian serupa tidak ada di tempat lain.
+Dari tinjauan tersebut terlihat bahwa masa tunggu sudah diteliti sebagai kebijakan dan sebagai faktor minat, informasi haji sudah dihubungkan dengan pemahaman jemaah, dan pelayanan pendaftaran sudah dihubungkan dengan kepuasan calon jemaah. Keenam penelitian tersebut belum mengukur pencarian informasi sengaja dan paparan informasi tidak sengaja sebelum mendaftar. Hubungan kedua jenis paparan itu dengan sikap calon jemaah terhadap masa tunggu setelah penjelasan petugas juga belum dikaji. Pembedanya terletak pada kedua variabel bebas, variabel terikat sikap terhadap masa tunggu, dan waktu pengukurannya. Di luar konteks haji, pola uji korelasi antara dua subvariabel pesan informasi dan sikap tanpa regresi pernah digunakan Ronauli, et al. (2016:125) dengan korelasi *Pearson product moment*, dan pola itulah yang dijadikan acuan metode dalam penelitian ini. Tinjauan bertopik haji di atas terbatas pada enam skripsi dari satu perguruan tinggi sehingga belum dapat disimpulkan bahwa penelitian serupa tidak ada di tempat lain.
 
 # F. Kerangka Pemikiran
 
-Variabel bebas penelitian ini adalah paparan informasi masa tunggu sebelum memutuskan mendaftar. Paparan dipahami sebagai pengalaman memperoleh informasi melalui dua cara yang dibedakan Niederdeppe, et al. (2007:155), yaitu mencari dengan sengaja (*seeking*) dan memperoleh informasi dalam kebiasaan sehari-hari tanpa mencarinya dengan sengaja (*scanning*). Informasi yang diperoleh lewat *scanning* tetap memerlukan perhatian yang cukup agar tersimpan dalam ingatan dan dapat diingat kembali (Kelly, et al., 2009:722). Kelly, et al. (2009:727) mengukur keduanya dengan menanyakan pengalaman responden selama 12 bulan terakhir dari tiap sumber informasi, dan cara itu diadaptasi dalam penelitian ini.
+Variabel bebas dalam penelitian ini terdiri atas dua bentuk pengalaman memperoleh informasi masa tunggu sebelum memutuskan mendaftar, mengikuti pembedaan Niederdeppe, et al. (2007:155). Variabel bebas pertama (X1) adalah pencarian informasi sebelum memutuskan mendaftar (*information seeking*), yaitu usaha aktif mencari informasi tertentu di luar kebiasaan sehari-hari. Variabel bebas kedua (X2) adalah paparan informasi tidak sengaja sebelum memutuskan mendaftar (*information scanning*), yaitu perolehan informasi dalam kebiasaan sehari-hari tanpa dicari dengan sengaja. Informasi yang diperoleh melalui *scanning* tetap memerlukan perhatian cukup agar tersimpan dalam ingatan dan dapat diingat kembali (Kelly, et al., 2009:722). Kelly, et al. (2009:727-728) mengukur keduanya dengan menanyakan pengalaman responden selama 12 bulan terakhir dari tiap sumber informasi, dan cara itu diadaptasi dalam penelitian ini. Kedua bentuk paparan ditempatkan sebagai dua variabel bebas terpisah karena meta-analisis Lewis, et al. (2024:472) menunjukkan bahwa *seeking* dan *scanning* berkorelasi sedang (r = 0,35). Angka tersebut menandakan keduanya saling berkaitan tetapi tetap merupakan dua perilaku informasi yang berbeda.
 
-Variabel terikat adalah respons calon jemaah haji terhadap informasi masa tunggu yang disampaikan petugas. Respons dibedakan atas tiga jenis mengikuti pembagian Breckler (1984:1191), yaitu kognitif, afektif, dan konatif. Breckler membahas ketiganya sebagai komponen sikap, sedangkan penelitian ini memakai pembagiannya untuk mengelompokkan respons dan tidak mengukur sikap sebagai satu kesatuan. Pembedaan respons kognitif, afektif, dan konatif juga dipakai Ardiansyah (2026:33) ketika mengkaji respons jemaah terhadap kebijakan masa tunggu secara kualitatif. Ketiga jenis respons dianalisis terpisah karena masing-masing dijelaskan oleh teori yang berbeda dan arah hubungannya dengan paparan belum tentu sama.
+Variabel terikat (Y) adalah sikap calon jemaah haji terhadap masa tunggu keberangkatan, yang diukur setelah calon jemaah menerima penjelasan petugas pada saat pendaftaran. Menurut Breckler (1984:1191), sikap adalah respons evaluatif terhadap suatu objek yang mencakup tiga komponen, yaitu kognitif (pikiran atau keyakinan), afektif (perasaan), dan konatif atau perilaku (kesiapan atau kecenderungan bertindak). Breckler (1984:1191) melaporkan bahwa apabila ketiga komponen diukur melalui laporan verbal atas objek yang sama, korelasi antarkomponen cenderung tinggi. Pada penelitian ini, seluruh butir kognitif, afektif, dan konatif disusun searah dari kurang menerima sampai menerima dan siap menjalani masa tunggu sehingga ketiganya digabungkan menjadi satu skor total sikap.
 
-Hubungan paparan dengan respons kognitif dijelaskan melalui *Cognitive Mediation Model*. Menurut Eveland (2001:577), elaborasi meningkatkan pembelajaran karena informasi baru dihubungkan dengan pengalaman dan pengetahuan yang sudah tersimpan. Calon jemaah yang lebih sering terpapar informasi masa tunggu sebelum mendaftar diduga memiliki lebih banyak pengetahuan tersimpan untuk dihubungkan dengan penjelasan petugas sehingga pemahaman yang dirasakannya diduga lebih tinggi. Dugaan ini merupakan tafsir peneliti, sebab model tersebut membahas motivasi, perhatian, dan elaborasi, bukan paparan. Eveland (2001:572) justru mencatat penelitian terdahulu yang menunjukkan bahwa pengetahuan yang diperoleh orang dari berita hanya sedikit walaupun mereka terpapar berita itu.
+Hubungan pencarian informasi sebelum memutuskan mendaftar (X1) dengan sikap (Y) bertumpu pada fungsi pencarian informasi dalam proses mengambil keputusan. Hornik, et al. (2013:2) menyatakan bahwa orang yang sengaja mencari informasi biasanya sedang berada dalam proses mengambil keputusan. Informasi yang dicari dapat membantu pengambilan keputusan, mengurangi ketidakpastian, meredakan kecemasan, atau memperkuat keyakinan atas keputusan yang diambil (Hornik, et al., 2013:2). Zeithaml, et al. (1993:9) juga mengemukakan bahwa informasi dari luar yang diperoleh secara aktif membentuk perkiraan seseorang tentang layanan yang akan diterimanya. Calon jemaah yang lebih sering sengaja mencari informasi masa tunggu sebelum mendaftar diduga datang dengan perkiraan yang lebih matang. Ketika petugas menyampaikan estimasi masa tunggu, ketidakpastian mereka diduga lebih rendah sehingga sikap mereka cenderung lebih menerima dan siap.
 
-Hubungan paparan dengan respons afektif dijelaskan melalui dua langkah. Pertama, informasi dari luar, baik yang diperoleh secara aktif maupun pasif, membentuk perkiraan seseorang tentang layanan yang akan diterimanya (Zeithaml, et al., 1993:9). Kedua, kejadian yang dinilai tidak terduga memunculkan rasa terkejut (Roseman, et al., 1996:257). Calon jemaah yang sudah memiliki perkiraan tentang masa tunggu diduga tidak terlalu terkejut ketika angka yang disampaikan petugas dekat dengan perkiraannya. Untuk rasa khawatir, arah hubungannya tidak ditentukan, karena calon jemaah yang sudah mengetahui lamanya masa tunggu dapat tidak terkejut tetapi tetap khawatir. Respons afektif dalam penelitian ini mencakup terkejut dan khawatir. Rasa khawatir didekatkan dengan *fear* dalam model Roseman, et al. (1996:258), dan pendekatan itu merupakan tafsir peneliti.
+Hubungan paparan informasi tidak sengaja sebelum memutuskan mendaftar (X2) dengan sikap (Y) dijelaskan melalui sifat paparan yang berulang. Menurut Hornik, et al. (2013:2), meskipun satu kali pencarian sengaja dapat lebih kuat daripada satu kali paparan tidak sengaja, *scanning* berlangsung jauh lebih sering sehingga paparan berulang secara kumulatif tetap berperan besar. Hornik, et al. (2013:3) mengajukan tiga cara kerja *scanning*, yaitu menambah peluang memperoleh dan mengingat informasi baru (*new information acquisition*), menguatkan keyakinan bahwa suatu keadaan umum dijalani banyak orang (*normative reinforcement*), serta menjadi pengingat pertimbangan ketika mengambil keputusan (*reminding*). Zeithaml, et al. (1993:9) juga menempatkan informasi pasif dan komunikasi dari mulut ke mulut sebagai pembentuk perkiraan awal layanan. Calon jemaah yang lebih sering menerima paparan informasi masa tunggu secara tidak sengaja diduga lebih terbiasa memandang panjangnya antrean haji sebagai keadaan umum. Karena itu, sikap mereka terhadap masa tunggu diduga lebih menerima. Peneliti mencatat bahwa Hornik, et al. (2013:3) mengajukan ketiga mekanisme itu secara konseptual tanpa mengujinya seluruhnya secara sistematis, dan Zeithaml, et al. (1993:1) menyusun proposisi pada konteks layanan komersial. Mekanisme internal tersebut tidak diukur dalam penelitian ini.
 
-Hubungan paparan dengan respons konatif bertumpu pada konsep niat. Ajzen (1991:181) mendefinisikan niat sebagai petunjuk seberapa keras seseorang bersedia berusaha untuk melakukan suatu perilaku. Respons konatif dalam penelitian ini adalah niat menindaklanjuti informasi masa tunggu, yaitu niat bertanya kepada petugas dan niat mengecek estimasi melalui aplikasi resmi. Penelitian ini hanya memakai konsep niat dan tidak mengukur tiga penentu niat dalam *Theory of Planned Behavior* sehingga teori tersebut tidak diuji. Dukungan empiris untuk hubungan paparan dengan niat diambil dari meta-analisis Lewis, et al. (2024:468), yang menemukan asosiasi *seeking* dan *scanning* dengan niat berperilaku dalam konteks informasi kesehatan. Calon jemaah yang lebih sering terpapar diduga lebih berniat menindaklanjuti informasi, walaupun arah sebaliknya juga mungkin apabila ia merasa informasinya sudah cukup.
-
-Ketiga teori di atas menjelaskan tiap jenis respons, tetapi tidak satu pun memuat paparan informasi sebagai variabelnya. Hubungan paparan dengan tiap jenis respons karena itu merupakan dugaan peneliti yang diuji dalam penelitian ini, dan hipotesis dirumuskan tanpa arah.
+Dukungan empiris untuk hubungan kedua variabel bebas dengan sikap berasal dari meta-analisis Lewis, et al. (2024:468, 473) terhadap 21 penelitian dengan 39.510 responden pada konteks informasi kesehatan. Meta-analisis itu menemukan bahwa baik *seeking* (r = 0,11; k = 6) maupun *scanning* (r = 0,10; k = 6) berhubungan positif dan signifikan dengan sikap terkait topik, walaupun ukuran hubungannya tergolong kecil (Lewis, et al., 2024:473, 475). Dalam kehidupan sehari-hari, calon jemaah dapat sekaligus mencari informasi secara sengaja dan menerima paparan secara tidak sengaja (Lewis, et al., 2024:472). Penelitian ini karena itu menguji hubungan X1 dengan Y secara parsial, hubungan X2 dengan Y secara parsial, serta hubungan X1 dan X2 secara bersama-sama (simultan) dengan Y. Mengingat rujukan empiris tersebut berasal dari konteks kesehatan dan bukan layanan haji, arah hubungan dalam penelitian ini tidak dipastikan lebih dulu sehingga ketiga hipotesis dirumuskan tanpa arah.
 
 Skema alur penelitian digambarkan sebagai berikut.
 
 ![](tema-2/proposal/gambar/skema-alur.png){width=14cm}
 
-Gambar 1. Skema alur penelitian. Garis menunjukkan hubungan yang diuji, bukan arah sebab akibat.
+Gambar 1. Skema alur penelitian. Garis padat menunjukkan hubungan parsial, garis putus-putus menunjukkan hubungan simultan, dan seluruh garis menunjukkan hubungan yang diuji, bukan arah sebab akibat.
 
 Matriks operasionalisasi variabel disajikan pada tabel berikut.
 
 | Variabel | Definisi operasional | Dimensi | Indikator | Butir | Skala | Sumber |
 |----------------|----------------|--------------|----------------|----------|------------|--------------|
-| Paparan informasi masa tunggu sebelum memutuskan mendaftar (X) | Seberapa sering calon jemaah, dalam 12 bulan sebelum memutuskan mendaftar, memperoleh informasi masa tunggu haji dari berbagai sumber, baik dengan sengaja mencarinya maupun tanpa mencarinya | *Seeking* | Sengaja mencari dari media sosial, internet, keluarga atau teman atau tetangga, dan kantor atau petugas sebelum hari pendaftaran | A1 sampai A4 | Ordinal, 1 sampai 4 (tidak pernah sampai lebih dari 5 kali) | Diadaptasi dari Kelly, et al. (2009:727) |
-| | | *Scanning* | Menemukan tanpa mencari dari media sosial, internet atau berita, dan keluarga atau teman atau tetangga | A5 sampai A7 | Ordinal, 1 sampai 4 | Diadaptasi dari Kelly, et al. (2009:728) |
-| Respons kognitif (Y1) | Tingkat pemahaman yang dirasakan calon jemaah atas informasi yang dijelaskan petugas | Pemahaman yang dirasakan | Memahami estimasi keberangkatan, cara mengecek, dan waktu mulai dapat dicek | B1 sampai B3 | Ordinal, Likert 1 sampai 5 | Breckler (1984:1191); isi penjelasan petugas menurut pengamatan peneliti |
-| Respons afektif (Y2) | Kuat lemahnya reaksi emosi calon jemaah setelah mengetahui masa tunggunya | Terkejut | Terkejut atas lamanya masa tunggu, masa tunggu di luar dugaan | C1, C2 | Ordinal, Likert 1 sampai 5 | Roseman, et al. (1996:257) |
-| | | Khawatir | Khawatir tentang usia atau kesehatan, khawatir tidak berangkat sesuai estimasi | C3, C4 | Ordinal, Likert 1 sampai 5 | Pengamatan peneliti; Roseman, et al. (1996:258) |
-| Respons konatif (Y3) | Kuat lemahnya niat calon jemaah menindaklanjuti informasi masa tunggu | Niat bertanya kepada petugas | Berniat bertanya lagi, menanyakan hal lain tentang jadwal, menghubungi kantor lagi | D1 sampai D3 | Ordinal, Likert 1 sampai 5 | Ajzen (1991:181); pengamatan peneliti |
-| | | Niat mengecek melalui aplikasi resmi | Berniat mengecek estimasi, mengecek berkala, memantau pembaruan | D4 sampai D6 | Ordinal, Likert 1 sampai 5 | Ajzen (1991:181); pengamatan peneliti |
+| Pencarian informasi sebelum memutuskan mendaftar (*Seeking* / X1) | Frekuensi usaha aktif calon jemaah mencari informasi masa tunggu haji dalam 12 bulan sebelum memutuskan mendaftar | Sumber pencarian aktif | Sengaja mencari dari media sosial, internet atau situs berita, keluarga atau teman atau tetangga, dan kantor atau petugas sebelum hari pendaftaran | A1 sampai A4 | Ordinal, 1 sampai 4 (tidak pernah sampai lebih dari 5 kali) | Diadaptasi dari Niederdeppe, et al. (2007:155) dan Kelly, et al. (2009:727) |
+| Paparan informasi tidak sengaja sebelum memutuskan mendaftar (*Scanning* / X2) | Frekuensi calon jemaah memperoleh informasi masa tunggu haji tanpa mencarinya dengan sengaja dalam 12 bulan sebelum memutuskan mendaftar | Sumber paparan tidak sengaja | Melihat, membaca, atau mendengar tanpa mencari dari media sosial, internet atau berita, dan keluarga atau teman atau tetangga | A5 sampai A7 | Ordinal, 1 sampai 4 (tidak pernah sampai lebih dari 5 kali) | Diadaptasi dari Niederdeppe, et al. (2007:155) dan Kelly, et al. (2009:728) |
+| Sikap calon jemaah haji terhadap masa tunggu keberangkatan (Y) | Penilaian, perasaan, dan kesiapan calon jemaah terhadap masa tunggu keberangkatan haji setelah menerima penjelasan petugas pada saat pendaftaran (1 skor total) | Kognitif | Pandangan tentang wajar tidaknya masa tunggu, manfaat masa tunggu untuk persiapan, dan keadilan sistem antrean | B1 sampai B3 | Ordinal, Likert 1 sampai 5 (sangat tidak setuju sampai sangat setuju) | Breckler (1984:1191); konteks masa tunggu dari pengamatan peneliti |
+| | | Afektif | Perasaan tenang, ikhlas menerima, dan nyaman menjalani masa tunggu keberangkatan | B4 sampai B6 | Ordinal, Likert 1 sampai 5 | Breckler (1984:1191); konteks pengamatan peneliti |
+| | | Konatif | Kesiapan menunggu sesuai antrean, mengecek perkiraan di aplikasi Satu Haji, dan memantau pembaruan melalui saluran resmi | B7 sampai B9 | Ordinal, Likert 1 sampai 5 | Breckler (1984:1191); konteks layanan dari pengamatan peneliti |
 
-Skala paparan diadaptasi dari Kelly, et al. (2009:727), yang memakai jawaban ya atau tidak untuk *seeking* dan tiga kategori jumlah untuk *scanning*. Penelitian ini memakai empat kategori jumlah untuk keduanya supaya skornya dapat digabungkan, dan batas kategorinya ditetapkan peneliti. Selain butir pada tabel, kuesioner memuat tiga soal benar atau salah tentang isi penjelasan petugas. Skor soal itu dilaporkan sebagai pelengkap respons kognitif dan tidak dipakai untuk menguji hipotesis.
+Skala X1 dan X2 diadaptasi dari Kelly, et al. (2009:727-728), yang memakai jawaban ya atau tidak untuk *seeking* dan tiga kategori jumlah untuk *scanning*. Penelitian ini memakai empat kategori jumlah untuk keduanya agar kedua variabel bebas memakai satuan kategori yang seragam, dan batas kategorinya ditetapkan peneliti. Pada variabel Y, setiap komponen diwakili tiga pernyataan konkret yang memusat langsung pada objek masa tunggu keberangkatan. Kalimat tiap butir tidak mencampurkan penilaian terhadap pelayanan petugas dan menghindari ungkapan bermakna ganda sehingga maksudnya jelas bagi responden lintas usia dan latar pendidikan.
 
 # G. Hipotesis
 
 Berdasarkan kerangka pemikiran, hipotesis penelitian ini dirumuskan sebagai berikut.
 
-H~01~: Tidak terdapat hubungan yang signifikan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons kognitif calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+H~01~: Tidak terdapat hubungan yang signifikan secara parsial antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-H~11~: Terdapat hubungan yang signifikan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons kognitif calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+H~11~: Terdapat hubungan yang signifikan secara parsial antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-H~02~: Tidak terdapat hubungan yang signifikan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons afektif calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+H~02~: Tidak terdapat hubungan yang signifikan secara parsial antara paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-H~12~: Terdapat hubungan yang signifikan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons afektif calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+H~12~: Terdapat hubungan yang signifikan secara parsial antara paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) dan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-H~03~: Tidak terdapat hubungan yang signifikan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons konatif calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+H~03~: Tidak terdapat hubungan yang signifikan secara simultan antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) secara bersama-sama dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-H~13~: Terdapat hubungan yang signifikan antara paparan informasi masa tunggu sebelum memutuskan mendaftar dan respons konatif calon jemaah haji terhadap informasi masa tunggu keberangkatan.
+H~13~: Terdapat hubungan yang signifikan secara simultan antara pencarian informasi sebelum memutuskan mendaftar (*seeking*) dan paparan informasi tidak sengaja sebelum memutuskan mendaftar (*scanning*) secara bersama-sama dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
 
-Ketiga hipotesis dirumuskan tanpa arah dan diuji dua sisi pada taraf signifikansi 0,05.
+Ketiga hipotesis dirumuskan tanpa arah dan diuji pada taraf signifikansi 0,05, yaitu uji dua sisi untuk hubungan parsial dan uji signifikansi F simultan untuk hubungan ganda.
 
 # H. Langkah-langkah Penelitian
 
@@ -134,7 +126,7 @@ Penelitian ini memakai paradigma positivisme dengan pendekatan objektif. Gejala 
 
 ## 3. Metode Penelitian
 
-Metode yang digunakan adalah survei dengan desain potong lintang (*cross-sectional*), yaitu data dikumpulkan satu kali pada satu waktu. Karena data diambil satu kali dan tidak ada manipulasi variabel, hasil penelitian dibaca sebagai hubungan atau asosiasi, bukan bukti sebab akibat.
+Metode yang digunakan adalah survei dengan desain potong lintang (*cross-sectional*), yaitu data dikumpulkan satu kali pada satu waktu. Karena data diambil satu kali dan tidak ada manipulasi variabel, hasil penelitian dibaca sebagai hubungan, bukan bukti sebab akibat.
 
 ## 4. Jenis Data dan Sumber Data
 
@@ -160,36 +152,38 @@ Sampel diambil dengan teknik *consecutive sampling*, yaitu subjek yang memenuhi 
 
 1) baru menyelesaikan pendaftaran haji reguler pada hari pengisian;
 2) mendengar sendiri penjelasan petugas tentang estimasi keberangkatan;
-3) berusia sekurang-kurangnya 17 tahun;
+3) berusia sekurang-kurangnya 17 tahun, karena pada usia itu responden sudah memiliki Kartu Tanda Penduduk sehingga dianggap cakap mengisi kuesioner dan memberi persetujuan sendiri;
 4) bersedia mengisi kuesioner.
 
-Calon jemaah yang datang untuk urusan selain pendaftaran baru, yang penjelasannya hanya didengar pendamping, atau yang tidak sanggup menjawab walaupun butir dibacakan tidak dijadikan responden. Teknik ini dipilih karena daftar pendaftar tidak tersedia sebelum mereka datang sehingga pengundian tidak dapat dilakukan. Konsekuensinya, hasil penelitian hanya berlaku bagi pendaftar pada periode dan kantor tersebut, dan calon jemaah lanjut usia yang penjelasannya diwakili pendamping kurang terwakili. Kedua hal ini dinyatakan sebagai keterbatasan penelitian.
+Calon jemaah yang datang untuk urusan selain pendaftaran baru, yang penjelasannya hanya didengar pendamping, atau yang tidak sanggup menjawab walaupun butir dibacakan tidak dijadikan responden. Teknik ini dipilih karena daftar pendaftar tidak tersedia sebelum mereka datang sehingga pengundian tidak dapat dilakukan. Konsekuensinya, hasil penelitian hanya berlaku bagi calon jemaah yang tetap menyelesaikan pendaftaran pada periode dan kantor tersebut. Orang yang membatalkan niat mendaftar setelah mengetahui lamanya masa tunggu tidak tercakup dalam populasi, dan calon jemaah lanjut usia yang penjelasannya diwakili pendamping kurang terwakili. Kedua hal ini dicatat sebagai keterbatasan penelitian.
 
 ## 6. Teknik Pengumpulan Data
 
-Data dikumpulkan dengan kuesioner (angket) tertutup berbentuk formulir daring yang dibuat dengan Google Form. Responden membuka formulir itu di telepon genggamnya melalui kode QR atau tautan yang disediakan peneliti, lalu mengisinya di kantor segera setelah menerima penjelasan petugas. Bagi responden yang kesulitan membaca atau memakai formulir, peneliti membacakan butir dengan kalimat yang sama dan memasukkan jawaban yang disebutkan responden ke dalam formulir. Butir tentang paparan menanyakan pengalaman 12 bulan sebelum responden memutuskan mendaftar, sedangkan butir tentang respons menanyakan keadaan responden setelah mendengar penjelasan petugas. Pengumpulan data dilakukan setelah peneliti memperoleh izin penelitian dari kantor, dan persetujuan responden diminta sebelum pengisian.
+Data dikumpulkan dengan kuesioner (angket) tertutup berbentuk formulir daring yang dibuat dengan Google Form. Responden membuka formulir itu di telepon genggamnya melalui kode QR atau tautan yang disediakan peneliti, lalu mengisinya di kantor segera setelah menerima penjelasan petugas. Bagi responden yang kesulitan membaca atau memakai formulir, peneliti membacakan butir dengan kalimat yang sama dan memasukkan jawaban yang disebutkan responden ke dalam formulir. Butir X1 dan X2 menanyakan pengalaman 12 bulan sebelum responden memutuskan mendaftar, sedangkan butir Y menanyakan sikap responden terhadap masa tunggu keberangkatan setelah mendengar penjelasan petugas. Pengumpulan data dilakukan setelah peneliti memperoleh izin penelitian dari kantor, dan persetujuan responden diminta sebelum pengisian.
 
-Cara pengumpulan ini mengandung dua kelemahan. Jawaban atas butir paparan bertumpu pada ingatan responden tentang kejadian yang sudah lewat, dan saat "memutuskan mendaftar" ditentukan oleh responden sendiri sehingga jawabannya dapat tidak tepat walaupun pilihannya berupa kategori jumlah. Kuesioner juga diisi di kantor sesaat setelah responden dilayani sehingga responden dapat merasa sungkan menyatakan belum paham, terlebih apabila butir dibacakan oleh peneliti. Untuk mengurangi rasa sungkan tersebut, kuesioner tidak meminta nama, dan lembar persetujuan menyatakan bahwa jawaban dirahasiakan serta tidak memengaruhi proses pendaftaran. Ketidaktepatan ingatan dan kemungkinan jawaban yang condong ke arah yang dianggap pantas dicatat sebagai keterbatasan penelitian.
+Cara pengumpulan ini mengandung tiga kelemahan. Pertama, jawaban atas butir X1 dan X2 bertumpu pada ingatan responden tentang kejadian yang sudah lewat, dan saat "memutuskan mendaftar" ditentukan oleh responden sendiri sehingga jawabannya dapat kurang tepat walaupun pilihannya berupa kategori jumlah. Kedua, kuesioner diisi di kantor sesaat setelah responden dilayani sehingga responden dapat merasa sungkan menyatakan sikap keberatan, terlebih apabila butir dibacakan oleh peneliti. Untuk mengurangi rasa sungkan tersebut, kuesioner tidak meminta nama, dan lembar persetujuan menyatakan bahwa jawaban dirahasiakan serta tidak memengaruhi proses pendaftaran. Ketiga, seluruh pernyataan sikap pada variabel Y disusun searah positif agar mudah dipahami responden lintas usia sehingga tetap terdapat kemungkinan responden cenderung menyetujui pernyataan secara seragam. Ketiga hal tersebut dicatat sebagai keterbatasan penelitian.
 
 ## 7. Validitas dan Reliabilitas
 
-Validitas butir diuji dengan korelasi *Pearson product moment* antara skor tiap butir dan skor total variabelnya menggunakan SPSS. Butir dinyatakan valid apabila r hitung lebih besar daripada r tabel pada taraf signifikansi 0,05. Reliabilitas diuji dengan *Alpha Cronbach* untuk tiap skor utama, yaitu paparan (7 butir), respons kognitif (3 butir), respons afektif (4 butir), dan respons konatif (6 butir). Instrumen dinyatakan reliabel apabila nilai alfa sekurang-kurangnya 0,70, yaitu batas bawah rentang nilai alfa yang dilaporkan sebagai nilai yang dapat diterima (Tavakol & Dennick, 2011:54). Skala respons kognitif hanya berisi tiga butir sehingga nilai alfanya dapat rendah, sebab jumlah butir yang sedikit menurunkan nilai alfa (Tavakol & Dennick, 2011:54). Jumlah butir yang sedikit pada skala itu dicatat sebagai keterbatasan instrumen. Tiga soal benar atau salah tidak diuji dengan *Alpha Cronbach* karena hanya menjadi pelengkap. Kuesioner pada tahap proposal ini masih tentatif, dan uji coba dilakukan setelah seminar.
+Validitas butir diuji dengan korelasi *Pearson product moment* antara skor tiap butir dan skor total variabelnya menggunakan SPSS. Butir dinyatakan valid apabila r hitung lebih besar daripada r tabel pada taraf signifikansi 0,05. Reliabilitas diuji dengan *Alpha Cronbach* untuk tiap variabel utama, yaitu pencarian informasi X1 (4 butir), paparan informasi tidak sengaja X2 (3 butir), dan sikap Y (9 butir). Instrumen dinyatakan reliabel apabila nilai alfa sekurang-kurangnya 0,70, yaitu batas bawah rentang nilai alfa yang dilaporkan sebagai nilai yang dapat diterima (Tavakol & Dennick, 2011:54). Skala X1 dan X2 masing-masing hanya berisi empat dan tiga butir yang menanyakan sumber informasi berbeda sehingga nilai alfanya berpeluang rendah, sebab jumlah butir yang sedikit menurunkan nilai alfa (Tavakol & Dennick, 2011:54). Keterbatasan jumlah butir pada kedua skala variabel bebas itu dicatat sebagai keterbatasan instrumen. Kuesioner pada tahap proposal ini masih tentatif, dan uji coba dilakukan sebelum pengumpulan data utama.
 
 ## 8. Teknik Analisis Data
 
-Analisis deskriptif dipakai untuk menjawab pertanyaan penelitian pertama dan kedua. Data karakteristik responden disajikan dalam frekuensi dan persentase. Skor paparan dan skor tiap jenis respons disajikan dalam rata-rata, simpangan baku, dan sebaran jawaban.
+Analisis deskriptif dipakai sebagai pengantar sebelum uji hipotesis untuk menggambarkan data penelitian. Data karakteristik responden disajikan dalam frekuensi dan persentase, sedangkan skor X1, X2, dan Y disajikan dalam rata-rata, simpangan baku, dan sebaran jawaban.
 
-Analisis inferensial dipakai untuk menjawab pertanyaan penelitian ketiga sampai kelima dan menguji hipotesis. Skor total tiap variabel diperlakukan sebagai data interval. Korelasi *Pearson product moment* mensyaratkan kedua variabel berdistribusi normal (Machali, 2021:156) sehingga sebaran data diuji normalitasnya lebih dulu. Apabila syarat itu terpenuhi, hubungan diuji dengan korelasi *Pearson*. Apabila tidak, hubungan diuji dengan korelasi *Rank Spearman*, yang dipakai untuk data berskala ordinal (Machali, 2021:151). Tiap hipotesis diuji pada taraf signifikansi 0,05. Karena tiga hipotesis diuji sekaligus, peluang memperoleh satu hasil signifikan secara kebetulan lebih besar daripada pada satu uji, dan risiko itu dicatat sebagai keterbatasan.
+Analisis inferensial dipakai untuk menjawab ketiga pertanyaan penelitian dan menguji hipotesis. Skor total tiap variabel diperlakukan sebagai data interval. Sebelum uji korelasi dijalankan, sebaran data diuji normalitasnya menggunakan uji *Kolmogorov-Smirnov* pada SPSS; data dinyatakan berdistribusi normal apabila nilai signifikansi lebih besar daripada 0,05 (Machali, 2021:114, 118).
 
-Sebagai analisis tambahan tanpa hipotesis, hubungan diperiksa juga untuk *seeking* dan *scanning* secara terpisah, untuk terkejut dan khawatir secara terpisah, serta untuk skor soal benar atau salah. Seluruh hasil dibaca sebagai hubungan, bukan sebagai pengaruh.
+Untuk menguji hipotesis pertama (X1 dengan Y) dan hipotesis kedua (X2 dengan Y) secara parsial, peneliti memakai korelasi *Pearson product moment* (KPPM) apabila data berdistribusi normal (Machali, 2021:156). Pola pengujian korelasi antara dua subvariabel informasi dan sikap tanpa regresi ini mengikuti penelitian Ronauli, et al. (2016:125). Apabila data tidak berdistribusi normal, hubungan parsial diuji memakai korelasi *Rank Spearman* (Machali, 2021:151). Hipotesis nol ditolak apabila nilai signifikansi dua sisi lebih kecil daripada 0,05.
+
+Untuk menguji hipotesis ketiga (X1 dan X2 secara bersama-sama dengan Y) secara simultan, peneliti memakai korelasi ganda (*multiple correlation*, koefisien R) melalui menu *Linear Regression* pada SPSS dengan mencermati nilai R dan nilai *Sig. F Change* pada tabel *Model Summary* (Machali, 2021:175, 178-181). Hipotesis nol ditolak apabila nilai *Sig. F Change* lebih kecil daripada 0,05 (Machali, 2021:180). Apabila syarat normalitas data tidak terpenuhi, hasil korelasi ganda tetap dilaporkan dengan mencatat pelanggaran syarat normalitas tersebut sebagai keterbatasan analisis.
+
+Seluruh hasil pengujian, baik parsial maupun simultan, dibaca sebagai hubungan dan bukan bukti sebab akibat. Pengujian tiga hipotesis sekaligus juga memperbesar peluang memperoleh satu hasil signifikan secara kebetulan, dan dengan sampel minimal 75 responden, korelasi berukuran kecil seperti temuan meta-analisis Lewis, et al. (2024:473) berpeluang tidak mencapai signifikansi statistik. Kedua hal tersebut dicatat sebagai keterbatasan analisis.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
 # DAFTAR PUSTAKA
-
-Ajzen, I. (1991). The theory of planned behavior. *Organizational Behavior and Human Decision Processes, 50*(2), 179-211. https://doi.org/10.1016/0749-5978(91)90020-T
 
 Al-Anwari, A. D. (2026). *Pengaruh masa tunggu terhadap minat masyarakat usia produktif dalam melaksanakan ibadah haji di Kabupaten Aceh Tamiang* [Skripsi, UIN Sunan Gunung Djati Bandung]. https://digilib.uinsgd.ac.id/130459/
 
@@ -199,11 +193,11 @@ Breckler, S. J. (1984). Empirical validation of affect, behavior, and cognition 
 
 Budiarti, R. A. (2025). *Pengaruh waiting list dan kondisi finansial terhadap minat masyarakat Kabupaten Cianjur untuk mendaftar sebagai calon jemaah haji reguler* [Skripsi, UIN Sunan Gunung Djati Bandung]. https://digilib.uinsgd.ac.id/118336/
 
-Eveland, W. P., Jr. (2001). The cognitive mediation model of learning from the news: Evidence from nonelection, off-year election, and presidential election contexts. *Communication Research, 28*(5), 571-601. https://doi.org/10.1177/009365001028005001
-
 Fitriyani, Y. (2025). *Pengaruh penggunaan alat bantu komunikasi digital terhadap tingkat pemahaman jemaah dalam pelaksanaan ibadah haji: Studi kasus pada Kelompok Bimbingan Ibadah Haji dan Umrah (KBIHU) Maqdis Bandung* [Skripsi, UIN Sunan Gunung Djati Bandung]. https://digilib.uinsgd.ac.id/117860/
 
 Ginting, R. A. P. (2025). *Pengaruh pelayanan informasi dan edukasi prosedur haji terhadap pemahaman haji di KBIHU Thuba Kabupaten Bandung: Studi kasus jemaah haji KBIHU Thuba Kabupaten Bandung tahun 2024* [Skripsi, UIN Sunan Gunung Djati Bandung]. https://digilib.uinsgd.ac.id/115501/
+
+Hornik, R., Parvanta, S., Mello, S., Freres, D., Kelly, B., & Schwartz, J. S. (2013). Effects of scanning (routine health information exposure) on cancer screening and prevention behaviors in the general population. *Journal of Health Communication, 18*(12), 1422-1435. https://doi.org/10.1080/10810730.2013.798381 (Naskah penulis resmi: https://pmc.ncbi.nlm.nih.gov/articles/PMC4235954/)
 
 Kelly, B. J., Niederdeppe, J., & Hornik, R. C. (2009). Validating measures of scanned information exposure in the context of cancer prevention and screening behaviors. *Journal of Health Communication, 14*(8), 721-740. https://doi.org/10.1080/10810730903295559
 
@@ -215,7 +209,7 @@ Niederdeppe, J., Hornik, R. C., Kelly, B. J., Frosch, D. L., Romantan, A., Steve
 
 Peraturan Presiden Republik Indonesia Nomor 92 Tahun 2025 tentang Kementerian Haji dan Umrah. (2025). https://peraturan.bpk.go.id/Details/331574/perpres-no-92-tahun-2025
 
-Roseman, I. J., Antoniou, A. A., & Jose, P. E. (1996). Appraisal determinants of emotions: Constructing a more accurate and comprehensive theory. *Cognition and Emotion, 10*(3), 241-277. https://doi.org/10.1080/026999396380240
+Ronauli, M. P. D. H., Wahyudin, U., Mustikasari, F., & Mirawati, I. (2016). Hubungan antara pesan kampanye 9 aksi ramah lingkungan di akun Twitter Earth Hour Bandung dengan sikap followers aktif terhadap gaya hidup ramah lingkungan. *Jurnal Manajemen Komunikasi, 1*(1), 125-144. https://doi.org/10.24198/jmk.v1i1.11017
 
 Sekretariat Kabinet Republik Indonesia. (2026, 28 September). *Tindak lanjut arahan Presiden Prabowo, antrean faktual haji turun jadi 14 tahun*. https://setkab.go.id/tindak-lanjut-arahan-presiden-prabowo-antrean-faktual-haji-turun-jadi-14-tahun/
 
@@ -239,7 +233,7 @@ Zeithaml, V. A., Berry, L. L., & Parasuraman, A. (1993). The nature and determin
 
 Assalamu'alaikum warahmatullahi wabarakatuh.
 
-Bapak/Ibu yang kami hormati, saya Mumtaaz Haekal, mahasiswa Program Studi Manajemen Haji dan Umrah, Fakultas Dakwah dan Komunikasi, Universitas Islam Negeri (UIN) Sunan Gunung Djati Bandung. Saya sedang meneliti informasi masa tunggu haji yang diperoleh calon jemaah dan tanggapan calon jemaah setelah menerima penjelasan petugas. Jawaban Bapak/Ibu dirahasiakan, hanya dipakai untuk penelitian, dan tidak memengaruhi proses pendaftaran haji. Pengisian memerlukan waktu sekitar 10 menit.
+Bapak/Ibu yang kami hormati, saya Mumtaaz Haekal, mahasiswa Program Studi Manajemen Haji dan Umrah, Fakultas Dakwah dan Komunikasi, Universitas Islam Negeri (UIN) Sunan Gunung Djati Bandung. Saya sedang meneliti informasi masa tunggu haji yang diperoleh calon jemaah sebelum mendaftar dan sikap calon jemaah terhadap masa tunggu keberangkatan setelah menerima penjelasan petugas. Jawaban Bapak/Ibu dirahasiakan, hanya dipakai untuk penelitian, dan tidak memengaruhi proses pendaftaran haji. Pengisian memerlukan waktu sekitar 5 sampai 10 menit.
 
 Dengan melanjutkan pengisian, Bapak/Ibu menyatakan bersedia menjadi responden.
 
@@ -250,9 +244,11 @@ Dengan melanjutkan pengisian, Bapak/Ibu menyatakan bersedia menjadi responden.
 3) Pendidikan terakhir: SD / SMP / SMA sederajat / Diploma atau Sarjana / Lainnya
 4) Hari ini datang: Sendiri / Didampingi keluarga
 
-**Bagian A. Informasi yang Diperoleh Sebelum Mendaftar**
+**Bagian A. Informasi yang Diperoleh Sebelum Mendaftar (X1 dan X2)**
 
-Petunjuk: pertanyaan berikut tentang 12 bulan sebelum Bapak/Ibu memutuskan mendaftar haji, bukan tentang hari ini. Informasi masa tunggu berarti informasi tentang berapa lama harus menunggu dari mendaftar sampai berangkat haji. Pilihan jawaban: tidak pernah, 1 sampai 2 kali, 3 sampai 5 kali, lebih dari 5 kali.
+Petunjuk: pertanyaan berikut tentang 12 bulan sebelum Bapak/Ibu memutuskan mendaftar haji, bukan tentang hari ini. Informasi masa tunggu berarti informasi tentang berapa lama harus menunggu dari mendaftar sampai berangkat haji. Pilihan jawaban: tidak pernah (1), 1 sampai 2 kali (2), 3 sampai 5 kali (3), lebih dari 5 kali (4).
+
+*Pencarian informasi secara sengaja (X1)*
 
 A1) Berapa kali Bapak/Ibu sengaja mencari informasi masa tunggu haji di media sosial (misalnya Instagram, Facebook, TikTok, atau YouTube)?
 
@@ -262,48 +258,32 @@ A3) Berapa kali Bapak/Ibu sengaja bertanya tentang masa tunggu haji kepada kelua
 
 A4) Berapa kali Bapak/Ibu datang atau bertanya ke kantor atau petugas haji tentang masa tunggu sebelum hari pendaftaran?
 
+*Paparan informasi tidak sengaja (X2)*
+
 A5) Berapa kali Bapak/Ibu melihat atau mendengar informasi masa tunggu haji di media sosial padahal tidak sedang mencarinya?
 
 A6) Berapa kali Bapak/Ibu melihat atau membaca informasi masa tunggu haji di internet atau berita padahal tidak sedang mencarinya?
 
 A7) Berapa kali Bapak/Ibu mendengar cerita tentang masa tunggu haji dari keluarga, teman, atau tetangga padahal tidak sedang menanyakannya?
 
-**Bagian B, C, dan D. Tanggapan Setelah Penjelasan Petugas**
+**Bagian B. Sikap terhadap Masa Tunggu Keberangkatan (Y)**
 
-Petunjuk: pernyataan berikut tentang keadaan Bapak/Ibu sekarang, setelah mendengar penjelasan petugas hari ini. Pilihan jawaban: sangat tidak setuju, tidak setuju, ragu-ragu, setuju, sangat setuju.
+Petunjuk: pernyataan berikut tentang pandangan, perasaan, dan kesiapan Bapak/Ibu terhadap masa tunggu keberangkatan haji setelah mendengar penjelasan petugas hari ini. Pilihan jawaban: sangat tidak setuju (1), tidak setuju (2), ragu-ragu (3), setuju (4), sangat setuju (5).
 
-B1) Saya memahami perkiraan tahun keberangkatan saya yang dijelaskan petugas.
+B1) Menurut saya, lamanya masa tunggu keberangkatan haji adalah hal yang wajar mengingat banyaknya pendaftar.
 
-B2) Saya memahami cara mengecek estimasi keberangkatan melalui aplikasi Satu Haji.
+B2) Menurut saya, masa tunggu yang panjang dapat dimanfaatkan untuk mempersiapkan diri sebelum berangkat haji.
 
-B3) Saya memahami kapan estimasi keberangkatan saya mulai dapat dicek.
+B3) Menurut saya, pengaturan antrean masa tunggu haji sesuai urutan pendaftaran adalah cara yang adil.
 
-C1) Saya terkejut mengetahui lamanya masa tunggu keberangkatan saya.
+B4) Saya merasa tenang setelah mengetahui perkiraan masa tunggu keberangkatan saya.
 
-C2) Lamanya masa tunggu yang disampaikan petugas di luar dugaan saya.
+B5) Saya merasa ikhlas menerima lamanya masa tunggu keberangkatan haji saya.
 
-C3) Saya khawatir dengan usia atau kesehatan saya ketika waktu keberangkatan tiba.
+B6) Saya merasa nyaman untuk menjalani masa tunggu keberangkatan sesuai perkiraan tersebut.
 
-C4) Saya khawatir tidak dapat berangkat sesuai estimasi.
+B7) Saya siap menunggu giliran keberangkatan haji sesuai antrean yang berlaku.
 
-D1) Saya berniat bertanya lagi kepada petugas apabila ada informasi masa tunggu yang belum jelas.
+B8) Saya siap mengecek perkiraan keberangkatan saya melalui aplikasi Satu Haji.
 
-D2) Saya berniat menanyakan kepada petugas hal lain tentang jadwal keberangkatan saya, misalnya kemungkinan percepatan.
-
-D3) Saya berniat datang atau menghubungi kantor lagi untuk menanyakan perkembangan masa tunggu saya.
-
-D4) Saya berniat mengecek estimasi keberangkatan saya melalui aplikasi Satu Haji.
-
-D5) Saya berniat mengecek estimasi keberangkatan saya secara berkala.
-
-D6) Saya berniat memantau pembaruan informasi masa tunggu melalui aplikasi Satu Haji.
-
-**Bagian E. Pertanyaan tentang Isi Penjelasan Petugas**
-
-Petunjuk: pilih benar, salah, atau tidak tahu.
-
-E1) Perkiraan masa tunggu yang disampaikan petugas kepada saya sekitar 26 tahun.
-
-E2) Estimasi keberangkatan dapat dicek melalui aplikasi Satu Haji dengan memasukkan nomor porsi.
-
-E3) Estimasi keberangkatan sudah dapat dicek pada hari yang sama dengan pendaftaran.
+B9) Saya siap memantau pembaruan informasi masa tunggu haji melalui saluran resmi.

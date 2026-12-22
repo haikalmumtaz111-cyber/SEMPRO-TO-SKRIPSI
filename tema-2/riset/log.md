@@ -539,9 +539,26 @@
 - **Hasil pertemuan dengan Bu Putri (dilaporkan user + foto `riset/revisi-pasca-sempro/foto-acc-skema-bu-putri.jpg`):**
   - Bu Putri **menyetujui** rancangan revisi `X1, X2 -> 1 Y (Sikap)` ("Iya, sok lanjutin"). Judul, variabel `X1` (*seeking*), `X2` (*scanning*), `Y` (Sikap calon jemaah haji terhadap masa tunggu keberangkatan, 1 skor total), dan alur uji normalitas -> KPPM (cadangan Rank Spearman) tidak dicoret.
   - Pada Gambar 1 (Skema Alur Penelitian Baru), Bu Putri menambahkan garis penghubung vertikal antara `X1` dan `X2` lalu menarik garis horizontal ke `Y`, sehingga jalur pengujian menjadi 3: (1) `X1 -> Y` (KPPM), (2) `X2 -> Y` (KPPM), dan (3) `X1` dan `X2` bersama-sama menuju `Y` (**Korelasi Ganda / R**).
-  - Bu Putri menyebut rumusan masalah dapat menjadi **3** (sesuai 3 jalur pengujian).
+  - Bu Putri sempat menanyakan kembali mengapa tidak langsung memakai "Pengaruh" (dan menyebut survei satu kali tetap "bisa" memakai pengaruh), namun setelah user menjelaskan tujuannya memang menguji ada tidaknya hubungan dan bukan sebab akibat, Bu Putri menyetujui tetap memakai **"Hubungan"**.
+  - Bu Putri menyebut rumusan masalah dapat menjadi **3** (sesuai 3 jalur pengujian: parsial `X1 -> Y`, parsial `X2 -> Y`, dan simultan `X1 & X2 -> Y`).
 - **Keputusan user:**
   - Merombak penuh `proposal/proposal.md` dan kuesioner sesuai rancangan yang disetujui Bu Putri (target selesai dalam 2 hari, Rabu 23 Desember 2026), lalu meminta tanda tangan Bu Putri terlebih dahulu sebelum menghadap Bu Shilah (Penelaah 2) dengan naskah baru.
 - **Tugas berikutnya:** Memutuskan 1 per 1 rincian sebelum merombak `proposal.md` (pertama: 3 rumusan masalah hubungan saja vs 6 rumusan), mengecek rujukan metodologi Korelasi Ganda, menyusun ulang teori/kuesioner Y Sikap, lalu merombak naskah lengkap dan membangun ulang `output/proposal.docx`.
+
+
+## 22 Desember 2026 (perombakan penuh proposal sesuai ACC Bu Putri dan build Word baru)
+
+- **Keputusan user yang dikunci (21 sampai 22 Desember 2026):**
+  - Keputusan 1 (Rumusan masalah): **Pilihan A** (3 rumusan masalah hubungan saja + 3 tujuan + 3 pasang hipotesis: parsial `X1 -> Y`, parsial `X2 -> Y`, simultan `X1 & X2 -> Y`).
+  - Keputusan 2 (Teori Kerangka Pemikiran): **Pilihan A** (masukkan **Hornik dkk., 2013** dari PDF resmi `nihms-641947.PDF` / `PMC4235954` yang diunduh user, bersama Niederdeppe 2007, Kelly 2009, Zeithaml 1993, Lewis 2024, Breckler 1984; lepas Eveland, Roseman, Ajzen, dan McGuire 1989 yang bab bukunya tertutup).
+  - Keputusan 3 (Kuesioner `Y` Sikap): **Pilihan A** (9 butir searah positif `B1` sampai `B9`, 3 per komponen Breckler, tanpa kata "terkejut" dan "khawatir"; total 16 butir termasuk `A1`–`A7`; Bagian E soal benar-salah lama dihapus).
+- **Yang dikerjakan:**
+  - Memverifikasi langsung halaman **Machali (2021)** dari Drive user untuk Uji Normalitas Kolmogorov-Smirnov (hlm. 114, 118) dan Korelasi Ganda (`R` serta `Sig. F Change`, hlm. 175, 178 sampai 181), serta halaman **Hornik dkk. (2013)** (`nihms-641947.PDF`, hlm. 2 dan 3) dan mencatat ringkasannya di `riset/ringkasan-jurnal.md`.
+  - Menggambar ulang `proposal/gambar/skema-alur.png` (1800 x 620, 300 DPI) dengan 3 jalur persis coretan Bu Putri: garis padat `H1 (KPPM)`, `H2 (KPPM)`, dan garis putus-putus simultan `H3 (Korelasi Ganda)`.
+  - Memperbarui judul pada `proposal/sampul.json` dan merombak penuh `proposal/proposal.md` (bagian A sampai H, Daftar Pustaka 19 entri sinkron 100%, Lampiran Kuesioner 16 butir), termasuk memasukkan alasan batas usia 17 tahun dan keterbatasan calon jemaah yang batal mendaftar serta catatan kejelasan butir untuk mengantisipasi catatan Bu Shilah.
+  - Menjalankan `periksa.py` dan `metrik.py --preset akademik`: 0 penanda `[PERLU ...]`, 0 em dash/en dash, semua ambang `metrik.py` berstatus **LULUS** (rerata kalimat 19,4; simpangan baku 9,6; kalimat >= 28 kata 16,7%; semua diagnostik kaidah 0).
+  - Membangun ulang `output/proposal.docx` via `build_docx.sh tema-2` (sampul, logo UIN, skema baru 1800x620, dan 2 tabel terverifikasi rapi).
+- **Tugas berikutnya:** User memeriksa isi naskah dan tampilan manual di Word (`output/proposal.docx`: halaman judul, nomor halaman, tabel, pemenggalan halaman), memberi tahu bila siap di-push ke GitHub, lalu mencetak dan meminta tanda tangan Bu Putri (target Rabu, 23 Desember 2026) sebelum menghadap Bu Shilah.
+
 
 
