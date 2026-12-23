@@ -1,10 +1,10 @@
 # Status Keputusan Penelitian (Tema 2)
 
-Diperbarui: 22 Desember 2026
+Diperbarui: 23 Desember 2026
 
-## Status Pasca-Seminar (13 sampai 22 Desember 2026)
+## Status Pasca-Seminar (13 sampai 23 Desember 2026)
 
-- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai subbab E di `proposal.md` dan sudah disesuaikan istilahnya ke variabel Sikap. Revisi 2 (penjelasan maksud "item-item" agar tidak bias) sudah diantisipasi langsung melalui perombakan kuesioner Y Sikap yang konkret, satu cara baca, dan penjelasannya di Subbab F. User akan menghadap Bu Shilah setelah mendapat tanda tangan Penelaah 1 (Bu Putri).
+- **Penelaah 2 (Bu Shilah Suci Anugerah, M.Sos.):** Revisi 1 (menambah penelitian terdahulu) sudah selesai sebagai Subbab E di `proposal.md` dan sudah disesuaikan istilahnya ke variabel Sikap. Revisi 2 (penjelasan setiap subbab yang jelas dan tidak bias serta penjelasan maksud item-item) sudah diperkuat secara eksplisit: (1) penjelasan maksud setiap kelompok butir (`A1` sampai `A4`, `A5` sampai `A7` termasuk alasan kantor tidak masuk `X2`, serta `B1` sampai `B3` kognitif, `B4` sampai `B6` afektif, dan `B7` sampai `B9` konatif) ditambahkan langsung di bawah Matriks Operasionalisasi Subbab F; (2) subbab metodologi tipis (`H.2`, `H.3`, `H.4a`) diperjelas; (3) Lampiran Kuesioner Bagian B diberi sublabel komponen dan catatan transparansi anti-bias bahwa label komponen hanya tampil di naskah proposal dan disembunyikan pada Google Form responden agar tidak mengarahkan jawaban. User akan menghadap Bu Shilah setelah mendapat tanda tangan Penelaah 1 (Bu Putri).
 - **Penelaah 1 (Bu Putri), ACC AWAL DITERIMA (21 Desember 2026):**
   - Bu Putri menyetujui arah rancangan baru **`X1, X2 -> 1 Y (Sikap)`** ("Iya, sok lanjutin"), tetap memakai **"Hubungan"** (bukan Pengaruh), dengan tambahan garis **simultan** (Korelasi Ganda `R`) pada skema (`riset/revisi-pasca-sempro/foto-acc-skema-bu-putri.jpg`) dan **3 rumusan masalah**.
 - **Keputusan perombakan yang sudah dikunci (21 sampai 22 Desember 2026):**
@@ -12,8 +12,8 @@ Diperbarui: 22 Desember 2026
   2. **Susunan teori Kerangka Pemikiran (Subbab F):** **Pilihan A**, yaitu **Niederdeppe dkk. (2007)** & **Kelly dkk. (2009)** untuk `X1`/`X2`, **Hornik dkk. (2013:2-3)** (PDF resmi `nihms-641947.PDF` / `PMC4235954`) + **Zeithaml dkk. (1993:9)** + **Lewis dkk. (2024:468, 472-475)** untuk jembatan `X1`/`X2` ke sikap, dan **Breckler (1984:1191)** untuk `Y` (Sikap 3 komponen). Acuan metode KPPM ke sikap: **Ronauli dkk. (2016:125)**. Teori lama **Eveland (2001)**, **Roseman dkk. (1996)**, **Ajzen (1991)**, dan **McGuire (1989)** dilepas.
   3. **Rujukan metodologi (Machali, 2021 di Drive user):** Slovin hlm. 82, Uji Normalitas Kolmogorov-Smirnov hlm. 114 & 118, Rank Spearman hlm. 151, KPPM hlm. 156, Korelasi Ganda (`R` dan `Sig. F Change` pada taraf signifikansi 0,05) hlm. 175 serta 178 sampai 181.
   4. **Kuesioner `Y` (Sikap):** **Pilihan A (9 butir searah positif `B1` sampai `B9`, 3 per komponen Breckler, tanpa kata "terkejut" dan "khawatir")**, total 16 butir kuesioner (`4` `X1` + `3` `X2` + `9` `Y`). Soal benar-salah Bagian E lama dihapus.
-- **Status perombakan naskah (22 Desember 2026):** **SELESAI.** `proposal/sampul.json`, `proposal/gambar/skema-alur.png` (3 jalur sesuai coretan Bu Putri), `proposal/proposal.md` (bersih dari `[PERLU ...]`, lolos semua ambang `metrik.py`), dan `output/proposal.docx` sudah dibangun ulang.
-- **Tugas berikutnya:** User memeriksa isi naskah dan tampilan Word (`output/proposal.docx`, cek manual halaman judul, nomor halaman, tabel, pemenggalan halaman), lalu mencetak dan meminta tanda tangan Bu Putri (target Rabu, 23 Desember 2026), kemudian lanjut menghadap Bu Shilah.
+- **Status perombakan naskah & perapian tata letak (23 Desember 2026):** **SELESAI & SIAP CETAK.** `proposal/sampul.json`, `proposal/gambar/skema-alur.png` (3 jalur sesuai coretan Bu Putri), `proposal/proposal.md` (bersih dari `[PERLU ...]`, 0 em/en dash, lolos semua ambang `metrik.py`), `.claude/skills/sempro/scripts/rapikan_tabel.py` (lebar kolom tetap, `cantSplit`, `tblHeader`, `widow_control`, `keep_with_next`), dan `output/proposal.docx` (33 halaman: sampul + hlm. 1 sampai 32, diverifikasi visual lewat LibreOffice + `pdftoppm` tanpa judul menggantung, tanpa baris tabel atau angka kutipan terpotong) sudah siap dicetak.
+- **Tugas berikutnya:** User mengunduh `output/proposal.docx`, mencetak naskah, meminta tanda tangan Penelaah 1 (Bu Putri), lalu menghadap Penelaah 2 (Bu Shilah).
 
 ## Cara kerja tema 2
 

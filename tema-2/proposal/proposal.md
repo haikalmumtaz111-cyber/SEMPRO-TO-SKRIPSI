@@ -15,6 +15,10 @@ Penelitian tentang haji yang ditelusuri peneliti belum mengkaji kaitan tersebut.
 
 Kaitan itu perlu dikaji karena dua alasan. Bagi kajian manajemen haji dan umrah, penelitian ini menambahkan satu sisi yang belum banyak diperhatikan, yaitu pengalaman calon jemaah memperoleh informasi sebelum ia berhadapan dengan petugas pendaftaran. Bagi kantor layanan, hasilnya dapat menjadi bahan pertimbangan dalam menyampaikan informasi masa tunggu kepada pendaftar yang bekal informasinya berbeda-beda. Atas dasar itu, penelitian ini mengkaji hubungan paparan informasi sebelum pendaftaran dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan di Kantor Kementerian Haji dan Umrah Kabupaten Bandung.
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
 # B. Perumusan Masalah
 
 Calon jemaah haji menerima penjelasan tentang masa tunggu dari petugas pada saat pendaftaran, tetapi mereka datang dengan pengalaman mencari dan menerima informasi yang berbeda-beda. Belum diketahui apakah pencarian informasi sengaja dan paparan informasi tidak sengaja sebelum mendaftar berhubungan dengan sikap mereka setelah penjelasan petugas. Hubungan tersebut perlu diperiksa baik secara sendiri-sendiri maupun secara bersama-sama. Masalah penelitian ini adalah ada tidaknya hubungan antara pencarian informasi dan paparan informasi tidak sengaja sebelum memutuskan mendaftar, secara parsial maupun simultan, dengan sikap calon jemaah haji terhadap masa tunggu keberangkatan.
@@ -84,6 +88,10 @@ Skema alur penelitian digambarkan sebagai berikut.
 
 Gambar 1. Skema alur penelitian. Garis padat menunjukkan hubungan parsial, garis putus-putus menunjukkan hubungan simultan, dan seluruh garis menunjukkan hubungan yang diuji, bukan arah sebab akibat.
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
 Matriks operasionalisasi variabel disajikan pada tabel berikut.
 
 | Variabel | Definisi operasional | Dimensi | Indikator | Butir | Skala | Sumber |
@@ -94,7 +102,9 @@ Matriks operasionalisasi variabel disajikan pada tabel berikut.
 | | | Afektif | Perasaan tenang, ikhlas menerima, dan nyaman menjalani masa tunggu keberangkatan | B4 sampai B6 | Ordinal, Likert 1 sampai 5 | Breckler (1984:1191); konteks pengamatan peneliti |
 | | | Konatif | Kesiapan menunggu sesuai antrean, mengecek perkiraan di aplikasi Satu Haji, dan memantau pembaruan melalui saluran resmi | B7 sampai B9 | Ordinal, Likert 1 sampai 5 | Breckler (1984:1191); konteks layanan dari pengamatan peneliti |
 
-Skala X1 dan X2 diadaptasi dari Kelly, et al. (2009:727-728), yang memakai jawaban ya atau tidak untuk *seeking* dan tiga kategori jumlah untuk *scanning*. Penelitian ini memakai empat kategori jumlah untuk keduanya agar kedua variabel bebas memakai satuan kategori yang seragam, dan batas kategorinya ditetapkan peneliti. Pada variabel Y, setiap komponen diwakili tiga pernyataan konkret yang memusat langsung pada objek masa tunggu keberangkatan. Kalimat tiap butir tidak mencampurkan penilaian terhadap pelayanan petugas dan menghindari ungkapan bermakna ganda sehingga maksudnya jelas bagi responden lintas usia dan latar pendidikan.
+Skala X1 dan X2 diadaptasi dari Kelly, et al. (2009:727-728), yang memakai jawaban ya atau tidak untuk *seeking* dan tiga kategori jumlah untuk *scanning*. Penelitian ini memakai empat kategori jumlah untuk keduanya agar kedua variabel bebas memakai satuan kategori yang seragam, dan batas kategorinya ditetapkan peneliti. Butir A1 sampai A4 khusus mengukur pencarian informasi secara sengaja dari empat sumber, sedangkan butir A5 sampai A7 khusus mengukur paparan tanpa mencari dari tiga sumber di luar kantor. Kantor tidak dimasukkan ke dalam X2 karena mendatangi kantor sudah termasuk pencarian aktif.
+
+Pada variabel Y, sembilan butir kuesioner dibagi rata untuk tiga komponen sikap menurut Breckler (1984:1191). Butir B1 sampai B3 mengukur pandangan calon jemaah atas kewajaran, manfaat persiapan, dan keadilan antrean masa tunggu (kognitif). Butir B4 sampai B6 mengukur perasaan tenang, ikhlas menerima, dan nyaman menjalani masa tunggu (afektif). Butir B7 sampai B9 mengukur kesiapan menunggu sesuai antrean, mengecek perkiraan di aplikasi Satu Haji, dan memantau pembaruan melalui saluran resmi (konatif). Seluruh butir memusat langsung pada objek masa tunggu tanpa mencampurkan penilaian terhadap pelayanan petugas. Kalimatnya juga menghindari ungkapan bermakna ganda sehingga maksud tiap butir jelas dan tidak memicu bias tafsir bagi responden lintas usia maupun latar pendidikan.
 
 # G. Hipotesis
 
@@ -114,6 +124,10 @@ H~13~: Terdapat hubungan yang signifikan secara simultan antara pencarian inform
 
 Ketiga hipotesis dirumuskan tanpa arah dan diuji pada taraf signifikansi 0,05, yaitu uji dua sisi untuk hubungan parsial dan uji signifikansi F simultan untuk hubungan ganda.
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
 # H. Langkah-langkah Penelitian
 
 ## 1. Lokasi Penelitian
@@ -122,17 +136,17 @@ Penelitian dilakukan di Kantor Kementerian Haji dan Umrah Kabupaten Bandung, Jal
 
 ## 2. Paradigma dan Pendekatan
 
-Penelitian ini memakai paradigma positivisme dengan pendekatan objektif. Gejala diperlakukan sebagai sesuatu yang dapat diukur, dan hubungan antarvariabel diuji melalui data angka dan statistik. Pendekatan yang dipakai adalah pendekatan kuantitatif.
+Penelitian ini memakai paradigma positivisme dengan pendekatan objektif. Gejala penelitian diperlakukan sebagai sesuatu yang dapat diamati dan diukur secara seragam pada setiap responden melalui skor frekuensi X1, frekuensi X2, dan skor sikap Y. Hubungan antarvariabel selanjutnya diuji secara statistik menggunakan data angka sehingga pendekatan yang dipakai adalah pendekatan kuantitatif.
 
 ## 3. Metode Penelitian
 
-Metode yang digunakan adalah survei dengan desain potong lintang (*cross-sectional*), yaitu data dikumpulkan satu kali pada satu waktu. Karena data diambil satu kali dan tidak ada manipulasi variabel, hasil penelitian dibaca sebagai hubungan, bukan bukti sebab akibat.
+Metode yang digunakan adalah survei dengan desain potong lintang (*cross-sectional*), yaitu pengumpulan data satu kali pada satu waktu. Setiap responden mengisi kuesioner satu kali pada hari pendaftaran tanpa perlakuan dan tanpa pengukuran ulang di waktu lain. Karena data diambil satu kali dan tidak ada manipulasi variabel, hasil penelitian dibaca sebagai hubungan, bukan bukti sebab akibat.
 
 ## 4. Jenis Data dan Sumber Data
 
 ### a. Jenis Data
 
-Data yang dikumpulkan berupa data kuantitatif, yaitu skor jawaban responden atas kuesioner berskala bertingkat.
+Data yang dikumpulkan berupa data kuantitatif dalam bentuk angka skor jawaban responden atas kuesioner tertutup berskala bertingkat. Data tersebut terdiri atas skor frekuensi pencarian informasi X1 (skala 1 sampai 4), skor frekuensi paparan informasi tidak sengaja X2 (skala 1 sampai 4), serta skor sikap terhadap masa tunggu keberangkatan Y (skala Likert 1 sampai 5).
 
 ### b. Sumber Data
 
@@ -266,9 +280,15 @@ A6) Berapa kali Bapak/Ibu melihat atau membaca informasi masa tunggu haji di int
 
 A7) Berapa kali Bapak/Ibu mendengar cerita tentang masa tunggu haji dari keluarga, teman, atau tetangga padahal tidak sedang menanyakannya?
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
 **Bagian B. Sikap terhadap Masa Tunggu Keberangkatan (Y)**
 
 Petunjuk: pernyataan berikut tentang pandangan, perasaan, dan kesiapan Bapak/Ibu terhadap masa tunggu keberangkatan haji setelah mendengar penjelasan petugas hari ini. Pilihan jawaban: sangat tidak setuju (1), tidak setuju (2), ragu-ragu (3), setuju (4), sangat setuju (5).
+
+*Komponen kognitif (pandangan tentang masa tunggu)*
 
 B1) Menurut saya, lamanya masa tunggu keberangkatan haji adalah hal yang wajar mengingat banyaknya pendaftar.
 
@@ -276,14 +296,20 @@ B2) Menurut saya, masa tunggu yang panjang dapat dimanfaatkan untuk mempersiapka
 
 B3) Menurut saya, pengaturan antrean masa tunggu haji sesuai urutan pendaftaran adalah cara yang adil.
 
+*Komponen afektif (perasaan menerima atau nyaman)*
+
 B4) Saya merasa tenang setelah mengetahui perkiraan masa tunggu keberangkatan saya.
 
 B5) Saya merasa ikhlas menerima lamanya masa tunggu keberangkatan haji saya.
 
 B6) Saya merasa nyaman untuk menjalani masa tunggu keberangkatan sesuai perkiraan tersebut.
 
+*Komponen konatif (kesiapan menunggu dan memantau)*
+
 B7) Saya siap menunggu giliran keberangkatan haji sesuai antrean yang berlaku.
 
 B8) Saya siap mengecek perkiraan keberangkatan saya melalui aplikasi Satu Haji.
 
 B9) Saya siap memantau pembaruan informasi masa tunggu haji melalui saluran resmi.
+
+Catatan: label dimensi pada Bagian A dan label komponen pada Bagian B hanya dicantumkan pada naskah proposal untuk memudahkan pemeriksaan kecocokan butir dengan matriks operasionalisasi. Label tersebut tidak ditampilkan pada formulir Google Form yang diisi responden agar tidak mengarahkan jawaban.

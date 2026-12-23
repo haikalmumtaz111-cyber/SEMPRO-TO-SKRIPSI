@@ -561,4 +561,19 @@
 - **Tugas berikutnya:** User memeriksa isi naskah dan tampilan manual di Word (`output/proposal.docx`: halaman judul, nomor halaman, tabel, pemenggalan halaman), memberi tahu bila siap di-push ke GitHub, lalu mencetak dan meminta tanda tangan Bu Putri (target Rabu, 23 Desember 2026) sebelum menghadap Bu Shilah.
 
 
+## 23 Desember 2026 (perapian tata letak tabel/halaman Word dan penguatan catatan Bu Shilah)
+
+- **Masukan user:** User mengecek `output/proposal.docx` dan mengirim 3 tangkapan layar tampilan Word yang memperlihatkan: (1) judul `B. Perumusan Masalah` menggantung di bawah halaman, (2) baris pertama Tabel Matriks Operasionalisasi terbelah ke halaman berikutnya dengan angka tahun kutipan terpotong di tengah, dan (3) subbab `7. Validitas dan Reliabilitas` menggantung di bawah halaman. User meminta semua tata letak diperbaiki sekaligus memastikan catatan Penelaah 2 (Bu Shilah) sudah beres sebelum dicetak.
+- **Yang dikerjakan:**
+  - Memperkuat `proposal/proposal.md` untuk menjawab tuntas **Catatan 2 Bu Shilah** ("setiap sub bab bisa dijelaskan secara jelas dan tidak bias" dan kejelasan "maksud dari item-item"):
+    - Menambahkan penjelasan eksplisit tiap kelompok butir (`A1` sampai `A4` untuk `X1`, `A5` sampai `A7` untuk `X2` termasuk alasan kantor tidak masuk `X2`, serta `B1` sampai `B3` kognitif, `B4` sampai `B6` afektif, dan `B7` sampai `B9` konatif yang fokus pada masa tunggu tanpa mencampurkan penilaian petugas) tepat di bawah Matriks Operasionalisasi di Subbab F.
+    - Memperjelas uraian pada subbab metodologi tipis (`H.2 Paradigma dan Pendekatan`, `H.3 Metode Penelitian`, dan `H.4a Jenis Data`).
+    - Menambahkan sublabel komponen (`Komponen kognitif`, `Komponen afektif`, `Komponen konatif`) pada Lampiran Kuesioner Bagian B beserta catatan transparansi anti-bias bahwa label komponen hanya tampil di naskah proposal untuk memudahkan penelaahan dan tidak ditampilkan pada Google Form responden agar tidak mengarahkan jawaban.
+  - Memperbaiki skrip `.claude/skills/sempro/scripts/rapikan_tabel.py`: menambahkan `w:tblLayout w:type="fixed"`, lebar kolom proporsional (`USABLE_TWIPS = 7938`; tabel 7 kolom `[0.15, 0.19, 0.11, 0.19, 0.075, 0.115, 0.17]` ukuran `8,5 pt`, tabel 4 kolom `[0.06, 0.28, 0.30, 0.36]` ukuran `10 pt`), `w:cantSplit` di setiap baris tabel agar baris tidak terbelah lintas halaman, `w:tblHeader` di baris kepala agar berulang saat tabel berlanjut, `widow_control = True` di seluruh paragraf, serta `keep_with_next = True` pada judul, kalimat pengantar tabel/gambar/daftar, label bagian kuesioner, dan gambar.
+  - Menambahkan jeda halaman rapi (`<w:br w:type="page"/>`) di `proposal/proposal.md` sebelum `# B. Perumusan Masalah`, Matriks Operasionalisasi Variabel, `# H. Langkah-langkah Penelitian`, dan `Bagian B` Lampiran Kuesioner.
+  - Membangun ulang `output/proposal.docx` via `build_docx.sh tema-2`, mengonversi ke PDF lewat LibreOffice Writer, lalu memverifikasi visual seluruh 33 halaman (sampul + hlm. 1 sampai 32) dengan `pdftoppm`: Matriks Operasionalisasi kini muat utuh di 1 halaman penuh (hlm. 15) tanpa baris, angka kutipan, ataupun kata terpotong; `B. Perumusan Masalah` (hlm. 5), `H. Langkah-langkah Penelitian` (hlm. 18), dan `Bagian B` Kuesioner (hlm. 31) dimulai bersih di puncak halaman; `7. Validitas dan Reliabilitas` berada nyaman di tengah halaman (hlm. 22).
+  - Menjalankan ulang `periksa.py` (0 temuan baru; tersisa 4 catatan jinak yang memang disengaja) dan `metrik.py --preset akademik`: semua 9 ambang **LULUS** (rerata kalimat 19,6; simpangan baku 9,5; kalimat >= 28 kata 17,1%; 0 em/en dash; 0 penanda `[PERLU ...]`; seluruh diagnostik kaidah 0).
+- **Tugas berikutnya:** User mengunduh `output/proposal.docx` dari GitHub, mencetaknya, meminta tanda tangan Bu Putri (Penelaah 1), lalu menghadap Bu Shilah (Penelaah 2).
+
+
 
