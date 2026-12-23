@@ -576,4 +576,16 @@
 - **Tugas berikutnya:** User mengunduh `output/proposal.docx` dari GitHub, mencetaknya, meminta tanda tangan Bu Putri (Penelaah 1), lalu menghadap Bu Shilah (Penelaah 2).
 
 
+## 23 Desember 2026 (lanjutan: ACC resmi dua penguji & pengajuan SK Pembimbing Skripsi di SALAM)
+
+- **Pencapaian utama:**
+  - **Lembar Disposisi SUPS resmi ditandatangani kedua penelaah:** Penguji I (**Putri Diesy Fitriani, S.E.Sy., M.E.**) tanggal 23 Desember 2026 dan Penguji II (**Shilah Suci Anugerah, M.Sos.**) tanggal 21 Desember 2026 (genap sebulan sejak sempro 23 November 2026).
+  - User mengajukan **Pengajuan SK Pembimbing Skripsi** di SALAM (`salam.uinsgd.ac.id`) dengan judul baru sesuai `sampul.json`, Pembimbing 1 masih tercatat **H. Khoirizi M.Dasir, M.M.** (menunggu penggantian dari Labdak karena pensiun), dan Pembimbing 2 diajukan **Putri Diesy Fitriani, S.E.Sy., M.E.**.
+- **Yang dikerjakan:**
+  - Memverifikasi tautan akun resmi medsos Labdakom/Mandalla (`@labdakomuinsgd`, `@mandalla.tv`, YouTube `@MandallaTelevisi`) serta mengecek seluruh tangkapan layar bukti follow/subscribe/like dan syarat resmi Highlight "Pengajuan SK" Labdakom.
+  - Menyusun 1 berkas PDF gabungan 3 halaman (`1,19 MB`) berisi Lembar Disposisi SUPS asli (hlm. 1) + bukti follow dan like IG `@labdakomuinsgd` & `@mandalla.tv` (hlm. 2) + bukti subscribe dan like YouTube `MandallaTv` serta bonus IG `@mandallafm` (hlm. 3), memverifikasi tampilan visual seluruh halaman, lalu mengunggahnya secara privat ke Google Drive utama user (tidak dimasukkan ke repo GitHub demi privasi NIM dan tanda tangan).
+  - User telah selesai mengunggah berkas PDF gabungan dan menyimpan ajuan SK Pembimbing Skripsi di SALAM.
+- **Tugas berikutnya:** Menunggu ACC Labdak dan terbitnya SK Pembimbing Skripsi, lalu masuk tahap bimbingan skripsi (Google Form, uji coba instrumen, izin penelitian lapangan, dan penyusunan Bab I sampai III).
+
+
 
